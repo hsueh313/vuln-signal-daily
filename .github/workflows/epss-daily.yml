@@ -1,0 +1,70 @@
+name: EPSS daily delta
+
+on:
+  # 排程暫停：要啟用時把下面三行取消註解
+  # schedule:
+  #   # EPSS 約 13:30 UTC 發布；14:37 UTC = 台灣 22:37
+  #   - cron: "37 14 * * *"
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "指定日期 YYYY-MM-DD（留空 = 最新）"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: epss-daily
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # 快取 SQLite：有快取就只下載新的那一天，沒有也會自動補抓 7 天
+      - uses: actions/cache@v4
+        with:
+          path: epss.db
+          key: epss-db-${{ github.run_id }}
+          restore-keys: epss-db-
+
+      - name: Run
+        env:
+          REPORT_KEEP_DAYS: "0"   # 歷史報告保留天數；0 = 全部保留，例如 "365" = 只留一年
+          INPUT_DATE: ${{ github.event.inputs.date }}   # 經 env 傳入，避免指令注入
+        run: |
+          set -o pipefail
+          ARGS=(--db epss.db --out reports)
+          if [ -n "$INPUT_DATE" ]; then
+            if ! [[ "$INPUT_DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+              echo "日期格式錯誤：$INPUT_DATE（需 YYYY-MM-DD）"; exit 1
+            fi
+            ARGS+=(--date "$INPUT_DATE")
+          fi
+          python3 epss_delta.py "${ARGS[@]}" | tee run.log
+
+      - name: Job summary
+        run: |
+          cat reports/latest.md >> "$GITHUB_STEP_SUMMARY"
+
+      # 只 commit 報告（md/csv 很小）；CSV 原始資料與 db 都在 .gitignore
+      - name: Commit report
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A reports/
+          if git diff --cached --quiet; then echo "報告無變動"; exit 0; fi
+          git commit -m "EPSS report $(date -u +%F)"
+          for i in 1 2 3; do   # 期間有人 push 時先 rebase 再推
+            git pull --rebase origin "${GITHUB_REF_NAME}" && git push && exit 0
+            sleep 10
+          done
+          exit 1
