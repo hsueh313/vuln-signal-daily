@@ -16,8 +16,23 @@
 | `reports/latest.json` | 最新一天的完整結果（給程式讀） |
 | `reports/YYYY/MM/epss_delta_YYYY-MM-DD.{md,csv,json}` | 歷史每日報告 |
 
+EPSS 漲幅大、尚未進 KEV
+```bash
+curl -sL https://raw.githubusercontent.com/hsueh313/vuln-signal-daily/main/reports/latest.json | jq '.epss_jump_not_in_kev'
+```
+
+EPSS 漲幅大、已在 KEV
+```bash
+curl -sL https://raw.githubusercontent.com/hsueh313/vuln-signal-daily/main/reports/latest.json | jq '.epss_jump_in_kev'
+```
+
+KEV 近 7 天新增
 ```bash
 curl -sL https://raw.githubusercontent.com/hsueh313/vuln-signal-daily/main/reports/latest.json | jq '.kev_new_7d'
+```
+KEV 近 30 天新增但 EPSS < 0.1
+```bash
+curl -sL https://raw.githubusercontent.com/hsueh313/vuln-signal-daily/main/reports/latest.json | jq '.kev_low_epss'
 ```
 
 ## 報告內容
