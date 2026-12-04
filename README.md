@@ -46,6 +46,30 @@ EPSS 有時會整批重算分數（模型換版，或版本號不變但資料批
 
 重算日之後的漲幅改以重算當天為基準；重算日當天只輸出第 3、4 段。報告開頭的 ⚠ 警告會註明。
 
+## CSV 欄位
+
+CSV 只包含第 1、2 段（EPSS 漲幅觸發的 CVE）；第 3、4 段的 KEV 清單請見 md 或 JSON。
+
+| 欄位 | 說明 |
+|---|---|
+| `cve` | CVE 編號 |
+| `epss` | 報告日的 EPSS 分數 |
+| `epss_1d` / `epss_7d` | 1 日基準、7 日基準的分數（空白 = 當時尚無此 CVE） |
+| `delta_1d` / `delta_7d` | 1 日、7 日漲幅 |
+| `pct` / `pct_7d` | 報告日、7 日基準的百分位 |
+| `reasons` | 觸發原因，符合多條時以 `\|` 分隔，例如 `jump_1d\|jump_7d` |
+| `in_kev` / `kev_added` | 是否在 KEV、加入日期 |
+| `ransomware` | KEV 是否標記為勒索軟體已利用 |
+| `kev_product` | KEV 記載的廠商與產品 |
+
+`reasons` 的值：
+
+| 值 | 意思 |
+|---|---|
+| `jump_1d` | 比前一天漲 ≥ 0.2（突然暴漲） |
+| `jump_7d` | 比 7 日基準漲 ≥ 0.3（持續升溫） |
+| `new_cve_high` | 7 日基準那天還沒有這個 CVE，第一次出現就 ≥ 0.1（新漏洞一出來就被盯上） |
+
 ## JSON 欄位
 
 | 欄位 | 說明 |
@@ -54,7 +78,7 @@ EPSS 有時會整批重算分數（模型換版，或版本號不變但資料批
 | `baseline_1d` / `baseline_7d` | 實際使用的比較基準日；重算後可能與「前 1 / 7 天」不同 |
 | `warnings` | 警告訊息（重算、KEV 下載失敗、EPSS 未發布等） |
 | `kev_ok` | KEV 是否下載成功；**為 `false` 時 KEV 相關判斷皆不可信** |
-| `epss_jump_not_in_kev` / `epss_jump_in_kev` | 第 1、2 段 |
+| `epss_jump_not_in_kev` / `epss_jump_in_kev` | 第 1、2 段，欄位同 CSV，但 `reasons` 為陣列、漲幅欄位名為 `d1` / `d7`、產品欄位名為 `product` |
 | `kev_new_7d` | 第 3 段 |
 | `kev_low_epss` | 第 4 段 |
 
@@ -69,6 +93,18 @@ EPSS_LOCAL_DIR=./data python3 epss_delta.py --db epss.db --out reports  # 讀本
 ```
 
 `EPSS_LOCAL_DIR` 內的檔名須為 `epss_scores-YYYY-MM-DD.csv` 或 `.csv.gz`。
+
+## 補跑過去的報告
+
+第一次執行就能產出完整報告（程式會自動下載往前 7 天的 EPSS），但 `reports/` 只會從第一次執行那天開始累積。若要補過去的報告，在本機依日期執行後再 commit：
+
+```bash
+for d in 2026-11-20 2026-11-21 2026-11-22; do
+  python3 epss_delta.py --db epss.db --out reports --date "$d"
+done
+```
+
+補跑舊日期不會覆蓋 `latest.*`。KEV 只有最新版本，因此補跑報告中的「是否在 KEV」是以今天的 KEV 判斷，可能比當天實際狀況多。
 
 ## 設定
 
