@@ -1,10 +1,9 @@
 name: EPSS daily delta
 
 on:
-  # 排程暫停：要啟用時把下面三行取消註解
-  # schedule:
+  schedule:
   #   # EPSS 約 13:30 UTC 發布；14:37 UTC = 台灣 22:37
-  #   - cron: "37 14 * * *"
+    - cron: "37 14 * * *"
   workflow_dispatch:
     inputs:
       date:
