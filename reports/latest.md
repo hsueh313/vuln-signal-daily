@@ -1,15 +1,16 @@
-# EPSS 漲幅日報 2026-12-04
+# EPSS 漲幅日報 2026-12-05
 
-- 比較基準：1 日 = 2026-12-03，7 日 = 2026-12-01
+- 比較基準：1 日 = 2026-12-04，7 日 = 2026-12-01
 - 模型版本：v2026.06.15
 - 門檻：1d ≥ 0.2、7d ≥ 0.3、新 CVE ≥ 0.1，且分數 ≥ 0.1
 
 > ⚠ 2026-12-01 整批重算：3297 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-01 為基準。
 
-## 1. 漲幅大、尚未進 KEV（預警空窗）：1 筆
+## 1. 漲幅大、尚未進 KEV（預警空窗）：2 筆
 
 | CVE | EPSS | 1日前 | 7日前 | Δ7d | 百分位(7日前→今) | 觸發 | KEV/勒索 |
 |---|---|---|---|---|---|---|---|
+| [CVE-2024-39205](https://nvd.nist.gov/vuln/detail/CVE-2024-39205) | 0.423 | 0.184 | 0.184 | 0.239 | 0.97→0.99 | jump_1d |  |
 | [CVE-2026-125682](https://nvd.nist.gov/vuln/detail/CVE-2026-125682) | 0.235 | 0.235 | - | - | -→0.98 | new_cve_high |  |
 
 ## 2. 漲幅大、已在 KEV：7 筆
@@ -24,27 +25,24 @@
 | [CVE-2018-5430](https://nvd.nist.gov/vuln/detail/CVE-2018-5430) | 0.865 | 0.865 | 0.481 | 0.384 | 0.99→1.00 | jump_7d | KEV 2022-12-29 |
 | [CVE-2026-55255](https://nvd.nist.gov/vuln/detail/CVE-2026-55255) | 0.692 | 0.692 | 0.312 | 0.380 | 0.98→0.99 | jump_7d | KEV 2026-07-07 |
 
-## 3. KEV 近 7 天新增：9 筆
+## 3. KEV 近 7 天新增：6 筆
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
-| CVE-2026-139934 | 2026-12-04 | Microsoft Azure API Management (APIM) |  | 0.015 |
-| CVE-2026-80325 | 2026-12-04 | Ping Identity PingIDM |  | 0.007 |
-| CVE-2026-80326 | 2026-12-04 | Ping Identity PingIDM |  | 0.006 |
+| CVE-2026-139934 | 2026-12-04 | Microsoft Azure API Management (APIM) |  | 0.028 |
+| CVE-2026-80325 | 2026-12-04 | Ping Identity PingIDM |  | 0.029 |
+| CVE-2026-80326 | 2026-12-04 | Ping Identity PingIDM |  | 0.024 |
 | CVE-2026-87887 | 2026-12-03 | Acronis Acronis Backup |  | 0.018 |
 | CVE-2026-125160 | 2026-11-30 | TYPO3 TYPO3 CMS |  | 0.009 |
 | CVE-2026-61500 | 2026-11-30 | Rejetto HTTP File Server (HFS) |  | 0.553 |
-| CVE-2026-120705 | 2026-11-27 | OSGeo GeoServer |  | 0.227 |
-| CVE-2026-129243 | 2026-11-27 | OSGeo GeoServer |  | 0.712 |
-| CVE-2026-136716 | 2026-11-27 | Drupal Core |  | 0.056 |
 
-## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：28 筆
+## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：27 筆
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
-| CVE-2026-80326 | 2026-12-04 | Ping Identity PingIDM | 0.006 |
-| CVE-2026-80325 | 2026-12-04 | Ping Identity PingIDM | 0.007 |
-| CVE-2026-139934 | 2026-12-04 | Microsoft Azure API Management (APIM) | 0.015 |
+| CVE-2026-80326 | 2026-12-04 | Ping Identity PingIDM | 0.024 |
+| CVE-2026-80325 | 2026-12-04 | Ping Identity PingIDM | 0.029 |
+| CVE-2026-139934 | 2026-12-04 | Microsoft Azure API Management (APIM) | 0.028 |
 | CVE-2026-87887 | 2026-12-03 | Acronis Acronis Backup | 0.018 |
 | CVE-2026-125160 | 2026-11-30 | TYPO3 TYPO3 CMS | 0.009 |
 | CVE-2026-136716 | 2026-11-27 | Drupal Core | 0.056 |
@@ -69,4 +67,3 @@
 | CVE-2026-111793 | 2026-11-10 | Openwave Messaging Limited Webtop Media Transcoder | 0.013 |
 | CVE-2026-123218 | 2026-11-09 | IBM Aspera Faspex | 0.010 |
 | CVE-2026-19868 | 2026-11-06 | SonicWall SonicOS SSLVPN | 0.080 |
-| CVE-2024-27834 | 2026-11-04 | Apple Multiple Products | 0.010 |

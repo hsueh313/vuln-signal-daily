@@ -1,0 +1,376 @@
+{
+  "date": "2026-12-05",
+  "baseline_1d": "2026-12-04",
+  "baseline_7d": "2026-12-01",
+  "model_version": "v2026.06.15",
+  "warnings": [
+    "2026-12-01 整批重算：3297 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-01 為基準。"
+  ],
+  "kev_ok": true,
+  "kev_count": 1814,
+  "thresholds": {
+    "jump_1d": 0.2,
+    "jump_7d": 0.3,
+    "new_cve_min": 0.1,
+    "floor": 0.1
+  },
+  "epss_jump_not_in_kev": [
+    {
+      "cve": "CVE-2024-39205",
+      "epss": 0.42327,
+      "pct": 0.98736,
+      "epss_1d": 0.18428,
+      "epss_7d": 0.18428,
+      "pct_7d": 0.97306,
+      "d1": 0.23898999999999998,
+      "d7": 0.23898999999999998,
+      "reasons": [
+        "jump_1d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2026-125682",
+      "epss": 0.23529,
+      "pct": 0.97858,
+      "epss_1d": 0.23529,
+      "epss_7d": null,
+      "pct_7d": null,
+      "d1": 0.0,
+      "d7": null,
+      "reasons": [
+        "new_cve_high"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    }
+  ],
+  "epss_jump_in_kev": [
+    {
+      "cve": "CVE-2026-61500",
+      "epss": 0.5532,
+      "pct": 0.99054,
+      "epss_1d": 0.5532,
+      "epss_7d": 0.05981,
+      "pct_7d": 0.9346,
+      "d1": 0.0,
+      "d7": 0.49339,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-11-30",
+      "ransomware": false,
+      "product": "Rejetto HTTP File Server (HFS)"
+    },
+    {
+      "cve": "CVE-2026-119977",
+      "epss": 0.57072,
+      "pct": 0.9909,
+      "epss_1d": 0.57072,
+      "epss_7d": 0.08054,
+      "pct_7d": 0.94915,
+      "d1": 0.0,
+      "d7": 0.49018,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-11-03",
+      "ransomware": false,
+      "product": "WordPress WordPress Core"
+    },
+    {
+      "cve": "CVE-2025-48927",
+      "epss": 0.53363,
+      "pct": 0.9901,
+      "epss_1d": 0.53363,
+      "epss_7d": 0.12152,
+      "pct_7d": 0.96251,
+      "d1": 0.0,
+      "d7": 0.41211000000000003,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2025-07-01",
+      "ransomware": false,
+      "product": "TeleMessage TM SGNL"
+    },
+    {
+      "cve": "CVE-2026-19490",
+      "epss": 0.74238,
+      "pct": 0.99495,
+      "epss_1d": 0.74238,
+      "epss_7d": 0.33262,
+      "pct_7d": 0.984,
+      "d1": 0.0,
+      "d7": 0.40976,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-09-09",
+      "ransomware": false,
+      "product": "Citrix NetScaler"
+    },
+    {
+      "cve": "CVE-2025-25181",
+      "epss": 0.93667,
+      "pct": 0.99842,
+      "epss_1d": 0.93667,
+      "epss_7d": 0.54836,
+      "pct_7d": 0.99038,
+      "d1": 0.0,
+      "d7": 0.38831000000000004,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2025-03-10",
+      "ransomware": false,
+      "product": "Advantive VeraCore"
+    },
+    {
+      "cve": "CVE-2018-5430",
+      "epss": 0.86502,
+      "pct": 0.99737,
+      "epss_1d": 0.86502,
+      "epss_7d": 0.48054,
+      "pct_7d": 0.9888,
+      "d1": 0.0,
+      "d7": 0.38448,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2022-12-29",
+      "ransomware": false,
+      "product": "TIBCO JasperReports"
+    },
+    {
+      "cve": "CVE-2026-55255",
+      "epss": 0.69162,
+      "pct": 0.99368,
+      "epss_1d": 0.69162,
+      "epss_7d": 0.3119,
+      "pct_7d": 0.98303,
+      "d1": 0.0,
+      "d7": 0.37972,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-07-07",
+      "ransomware": false,
+      "product": "Langflow Langflow"
+    }
+  ],
+  "kev_new_7d": [
+    {
+      "cve": "CVE-2026-139934",
+      "dateAdded": "2026-12-04",
+      "product": "Microsoft Azure API Management (APIM)",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "dateAdded": "2026-12-04",
+      "product": "Ping Identity PingIDM",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "dateAdded": "2026-12-04",
+      "product": "Ping Identity PingIDM",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-87887",
+      "dateAdded": "2026-12-03",
+      "product": "Acronis Acronis Backup",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "dateAdded": "2026-11-30",
+      "product": "TYPO3 TYPO3 CMS",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-61500",
+      "dateAdded": "2026-11-30",
+      "product": "Rejetto HTTP File Server (HFS)",
+      "ransomware": false
+    }
+  ],
+  "kev_low_epss": [
+    {
+      "cve": "CVE-2026-80326",
+      "dateAdded": "2026-12-04",
+      "product": "Ping Identity PingIDM",
+      "epss": 0.02359
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "dateAdded": "2026-12-04",
+      "product": "Ping Identity PingIDM",
+      "epss": 0.02859
+    },
+    {
+      "cve": "CVE-2026-139934",
+      "dateAdded": "2026-12-04",
+      "product": "Microsoft Azure API Management (APIM)",
+      "epss": 0.02769
+    },
+    {
+      "cve": "CVE-2026-87887",
+      "dateAdded": "2026-12-03",
+      "product": "Acronis Acronis Backup",
+      "epss": 0.01841
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "dateAdded": "2026-11-30",
+      "product": "TYPO3 TYPO3 CMS",
+      "epss": 0.00857
+    },
+    {
+      "cve": "CVE-2026-136716",
+      "dateAdded": "2026-11-27",
+      "product": "Drupal Core",
+      "epss": 0.05559
+    },
+    {
+      "cve": "CVE-2026-133324",
+      "dateAdded": "2026-11-25",
+      "product": "Mitel MiCollab",
+      "epss": 0.00973
+    },
+    {
+      "cve": "CVE-2026-133311",
+      "dateAdded": "2026-11-25",
+      "product": "Mitel MiCollab",
+      "epss": 0.01128
+    },
+    {
+      "cve": "CVE-2026-133303",
+      "dateAdded": "2026-11-25",
+      "product": "Mitel MiCollab",
+      "epss": 0.01551
+    },
+    {
+      "cve": "CVE-2026-133275",
+      "dateAdded": "2026-11-25",
+      "product": "Mitel MiCollab",
+      "epss": 0.00903
+    },
+    {
+      "cve": "CVE-2026-103406",
+      "dateAdded": "2026-11-25",
+      "product": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router",
+      "epss": 0.01822
+    },
+    {
+      "cve": "CVE-2025-41450",
+      "dateAdded": "2026-11-25",
+      "product": "Danfoss AK-SM 800A Series",
+      "epss": 0.05092
+    },
+    {
+      "cve": "CVE-2023-25915",
+      "dateAdded": "2026-11-25",
+      "product": "Danfoss AK-SM 800A Series",
+      "epss": 0.0294
+    },
+    {
+      "cve": "CVE-2023-25914",
+      "dateAdded": "2026-11-25",
+      "product": "Danfoss AK-SM 800A Series",
+      "epss": 0.02184
+    },
+    {
+      "cve": "CVE-2026-132224",
+      "dateAdded": "2026-11-24",
+      "product": "Optimizely Web Experimentation",
+      "epss": 0.01121
+    },
+    {
+      "cve": "CVE-2026-131914",
+      "dateAdded": "2026-11-24",
+      "product": "Idunno AntiCsrf",
+      "epss": 0.04238
+    },
+    {
+      "cve": "CVE-2026-134624",
+      "dateAdded": "2026-11-23",
+      "product": "N-able MailAssure",
+      "epss": 0.0186
+    },
+    {
+      "cve": "CVE-2026-76466",
+      "dateAdded": "2026-11-20",
+      "product": "Cisco Expressway Series",
+      "epss": 0.02697
+    },
+    {
+      "cve": "CVE-2026-123890",
+      "dateAdded": "2026-11-20",
+      "product": "Broadcom VMware vCenter",
+      "epss": 0.0493
+    },
+    {
+      "cve": "CVE-2025-42884",
+      "dateAdded": "2026-11-20",
+      "product": "SAP NetWeaver",
+      "epss": 0.01102
+    },
+    {
+      "cve": "CVE-2024-10441",
+      "dateAdded": "2026-11-18",
+      "product": "Synology DiskStation Manager (DSM)",
+      "epss": 0.0309
+    },
+    {
+      "cve": "CVE-2026-123039",
+      "dateAdded": "2026-11-13",
+      "product": "Check Point Multiple Products",
+      "epss": 0.03269
+    },
+    {
+      "cve": "CVE-2026-20320",
+      "dateAdded": "2026-11-10",
+      "product": "Cisco BroadWorks",
+      "epss": 0.02678
+    },
+    {
+      "cve": "CVE-2026-125350",
+      "dateAdded": "2026-11-10",
+      "product": "Google Chromium",
+      "epss": 0.068
+    },
+    {
+      "cve": "CVE-2026-111793",
+      "dateAdded": "2026-11-10",
+      "product": "Openwave Messaging Limited Webtop Media Transcoder",
+      "epss": 0.01316
+    },
+    {
+      "cve": "CVE-2026-123218",
+      "dateAdded": "2026-11-09",
+      "product": "IBM Aspera Faspex",
+      "epss": 0.01014
+    },
+    {
+      "cve": "CVE-2026-19868",
+      "dateAdded": "2026-11-06",
+      "product": "SonicWall SonicOS SSLVPN",
+      "epss": 0.0804
+    }
+  ]
+}
