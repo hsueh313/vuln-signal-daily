@@ -1,11 +1,9 @@
 {
-  "date": "2026-12-08",
-  "baseline_1d": "2026-12-07",
-  "baseline_7d": "2026-12-01",
+  "date": "2026-12-09",
+  "baseline_1d": "2026-12-08",
+  "baseline_7d": "2026-12-02",
   "model_version": "v2026.06.15",
-  "warnings": [
-    "今天（2026-12-09）的 EPSS 尚未發布，報告日期為 2026-12-08。"
-  ],
+  "warnings": [],
   "kev_ok": true,
   "kev_count": 1815,
   "thresholds": {
@@ -16,9 +14,44 @@
   },
   "epss_jump_not_in_kev": [
     {
+      "cve": "CVE-2026-125812",
+      "epss": 0.50443,
+      "pct": 0.98951,
+      "epss_1d": 0.21548,
+      "epss_7d": 0.07323,
+      "pct_7d": 0.94519,
+      "d1": 0.28895000000000004,
+      "d7": 0.4312,
+      "reasons": [
+        "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2022-31061",
+      "epss": 0.75235,
+      "pct": 0.99524,
+      "epss_1d": 0.51403,
+      "epss_7d": 0.51403,
+      "pct_7d": 0.98961,
+      "d1": 0.23831999999999998,
+      "d7": 0.23831999999999998,
+      "reasons": [
+        "jump_1d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
       "cve": "CVE-2026-125682",
       "epss": 0.23529,
-      "pct": 0.97864,
+      "pct": 0.97878,
       "epss_1d": 0.23529,
       "epss_7d": null,
       "pct_7d": null,
@@ -33,13 +66,47 @@
       "product": ""
     },
     {
-      "cve": "CVE-2026-121827",
-      "epss": 0.13015,
-      "pct": 0.9646,
-      "epss_1d": 0.0944,
+      "cve": "CVE-2026-129245",
+      "epss": 0.21634,
+      "pct": 0.97717,
+      "epss_1d": null,
       "epss_7d": null,
       "pct_7d": null,
-      "d1": 0.03574999999999999,
+      "d1": null,
+      "d7": null,
+      "reasons": [
+        "new_cve_high"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2026-121827",
+      "epss": 0.13015,
+      "pct": 0.96484,
+      "epss_1d": 0.13015,
+      "epss_7d": null,
+      "pct_7d": null,
+      "d1": 0.0,
+      "d7": null,
+      "reasons": [
+        "new_cve_high"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2026-130196",
+      "epss": 0.10783,
+      "pct": 0.96008,
+      "epss_1d": null,
+      "epss_7d": null,
+      "pct_7d": null,
+      "d1": null,
       "d7": null,
       "reasons": [
         "new_cve_high"
@@ -52,14 +119,31 @@
   ],
   "epss_jump_in_kev": [
     {
+      "cve": "CVE-2026-136716",
+      "epss": 0.55343,
+      "pct": 0.99063,
+      "epss_1d": 0.54725,
+      "epss_7d": 0.05559,
+      "pct_7d": 0.93036,
+      "d1": 0.006179999999999963,
+      "d7": 0.49783999999999995,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-11-27",
+      "ransomware": false,
+      "product": "Drupal Core"
+    },
+    {
       "cve": "CVE-2026-61500",
       "epss": 0.5532,
-      "pct": 0.99056,
+      "pct": 0.99062,
       "epss_1d": 0.5532,
-      "epss_7d": 0.05981,
-      "pct_7d": 0.9346,
+      "epss_7d": 0.06452,
+      "pct_7d": 0.93883,
       "d1": 0.0,
-      "d7": 0.49339,
+      "d7": 0.48868,
       "reasons": [
         "jump_7d"
       ],
@@ -69,47 +153,12 @@
       "product": "Rejetto HTTP File Server (HFS)"
     },
     {
-      "cve": "CVE-2026-136716",
-      "epss": 0.54725,
-      "pct": 0.99045,
-      "epss_1d": 0.05559,
-      "epss_7d": 0.05559,
-      "pct_7d": 0.93024,
-      "d1": 0.49166,
-      "d7": 0.49166,
-      "reasons": [
-        "jump_1d",
-        "jump_7d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-11-27",
-      "ransomware": false,
-      "product": "Drupal Core"
-    },
-    {
-      "cve": "CVE-2026-119977",
-      "epss": 0.57072,
-      "pct": 0.99092,
-      "epss_1d": 0.57072,
-      "epss_7d": 0.08054,
-      "pct_7d": 0.94915,
-      "d1": 0.0,
-      "d7": 0.49018,
-      "reasons": [
-        "jump_7d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-11-03",
-      "ransomware": false,
-      "product": "WordPress WordPress Core"
-    },
-    {
       "cve": "CVE-2025-48927",
       "epss": 0.53363,
-      "pct": 0.99013,
+      "pct": 0.9902,
       "epss_1d": 0.53363,
       "epss_7d": 0.12152,
-      "pct_7d": 0.96251,
+      "pct_7d": 0.96257,
       "d1": 0.0,
       "d7": 0.41211000000000003,
       "reasons": [
@@ -121,29 +170,12 @@
       "product": "TeleMessage TM SGNL"
     },
     {
-      "cve": "CVE-2026-19490",
-      "epss": 0.74238,
-      "pct": 0.99496,
-      "epss_1d": 0.74238,
-      "epss_7d": 0.33262,
-      "pct_7d": 0.984,
-      "d1": 0.0,
-      "d7": 0.40976,
-      "reasons": [
-        "jump_7d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-09-09",
-      "ransomware": false,
-      "product": "Citrix NetScaler"
-    },
-    {
       "cve": "CVE-2025-25181",
       "epss": 0.93667,
-      "pct": 0.99842,
+      "pct": 0.99843,
       "epss_1d": 0.93667,
       "epss_7d": 0.54836,
-      "pct_7d": 0.99038,
+      "pct_7d": 0.99039,
       "d1": 0.0,
       "d7": 0.38831000000000004,
       "reasons": [
@@ -157,10 +189,10 @@
     {
       "cve": "CVE-2018-5430",
       "epss": 0.86502,
-      "pct": 0.99739,
+      "pct": 0.99741,
       "epss_1d": 0.86502,
       "epss_7d": 0.48054,
-      "pct_7d": 0.9888,
+      "pct_7d": 0.98881,
       "d1": 0.0,
       "d7": 0.38448,
       "reasons": [
@@ -174,10 +206,10 @@
     {
       "cve": "CVE-2026-55255",
       "epss": 0.69162,
-      "pct": 0.9937,
+      "pct": 0.99374,
       "epss_1d": 0.69162,
       "epss_7d": 0.3119,
-      "pct_7d": 0.98303,
+      "pct_7d": 0.98305,
       "d1": 0.0,
       "d7": 0.37972,
       "reasons": [
@@ -191,14 +223,13 @@
     {
       "cve": "CVE-2026-80325",
       "epss": 0.32436,
-      "pct": 0.9838,
-      "epss_1d": 0.03063,
+      "pct": 0.98391,
+      "epss_1d": 0.32436,
       "epss_7d": null,
       "pct_7d": null,
-      "d1": 0.29373,
+      "d1": 0.0,
       "d7": null,
       "reasons": [
-        "jump_1d",
         "new_cve_high"
       ],
       "in_kev": true,
@@ -256,13 +287,13 @@
       "cve": "CVE-2026-139934",
       "dateAdded": "2026-12-04",
       "product": "Microsoft Azure API Management (APIM)",
-      "epss": 0.04036
+      "epss": 0.09728
     },
     {
       "cve": "CVE-2026-87887",
       "dateAdded": "2026-12-03",
       "product": "Acronis Acronis Backup",
-      "epss": 0.01841
+      "epss": 0.04833
     },
     {
       "cve": "CVE-2026-125160",
