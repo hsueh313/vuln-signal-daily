@@ -3,9 +3,11 @@
   "baseline_1d": "2026-12-09",
   "baseline_7d": "2026-12-03",
   "model_version": "v2026.06.15",
-  "warnings": [],
+  "warnings": [
+    "今天（2026-12-11）的 EPSS 尚未發布，報告日期為 2026-12-10。"
+  ],
   "kev_ok": true,
-  "kev_count": 1821,
+  "kev_count": 1825,
   "thresholds": {
     "jump_1d": 0.2,
     "jump_7d": 0.3,
@@ -115,7 +117,7 @@
       ],
       "in_kev": true,
       "kev_added": "2026-12-09",
-      "ransomware": false,
+      "ransomware": true,
       "product": "Microsoft .NET Framework"
     },
     {
@@ -189,6 +191,30 @@
   ],
   "kev_new_7d": [
     {
+      "cve": "CVE-2026-136858",
+      "dateAdded": "2026-12-10",
+      "product": "JetBrains TeamCity",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-147577",
+      "dateAdded": "2026-12-10",
+      "product": "Fortinet FortiAnalyzer and FortiManager",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "dateAdded": "2026-12-10",
+      "product": "Palo Alto Networks PAN-OS",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "dateAdded": "2026-12-10",
+      "product": "Microsoft Windows",
+      "ransomware": false
+    },
+    {
       "cve": "CVE-2026-23871",
       "dateAdded": "2026-12-09",
       "product": "Meta Platforms WhatsApp",
@@ -204,7 +230,7 @@
       "cve": "CVE-2026-142748",
       "dateAdded": "2026-12-09",
       "product": "Microsoft .NET Framework",
-      "ransomware": false
+      "ransomware": true
     },
     {
       "cve": "CVE-2026-145717",
@@ -256,6 +282,24 @@
     }
   ],
   "kev_low_epss": [
+    {
+      "cve": "CVE-2026-147577",
+      "dateAdded": "2026-12-10",
+      "product": "Fortinet FortiAnalyzer and FortiManager",
+      "epss": 0.00991
+    },
+    {
+      "cve": "CVE-2026-136858",
+      "dateAdded": "2026-12-10",
+      "product": "JetBrains TeamCity",
+      "epss": 0.01662
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "dateAdded": "2026-12-10",
+      "product": "Palo Alto Networks PAN-OS",
+      "epss": 0.00426
+    },
     {
       "cve": "CVE-2026-52910",
       "dateAdded": "2026-12-09",
