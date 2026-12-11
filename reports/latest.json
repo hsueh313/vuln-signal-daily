@@ -1,10 +1,11 @@
 {
-  "date": "2026-12-10",
-  "baseline_1d": "2026-12-09",
-  "baseline_7d": "2026-12-03",
+  "date": "2026-12-11",
+  "baseline_1d": null,
+  "baseline_7d": null,
   "model_version": "v2026.06.15",
   "warnings": [
-    "今天（2026-12-11）的 EPSS 尚未發布，報告日期為 2026-12-10。"
+    "2026-12-11 整批重算：397 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-11 為基準。",
+    "今天本身是重算日，只輸出 KEV 相關清單；明天起恢復漲幅判斷。"
   ],
   "kev_ok": true,
   "kev_count": 1825,
@@ -14,181 +15,8 @@
     "new_cve_min": 0.1,
     "floor": 0.1
   },
-  "epss_jump_not_in_kev": [
-    {
-      "cve": "CVE-2026-125812",
-      "epss": 0.47223,
-      "pct": 0.98881,
-      "epss_1d": 0.50443,
-      "epss_7d": 0.07323,
-      "pct_7d": 0.94536,
-      "d1": -0.03220000000000006,
-      "d7": 0.39899999999999997,
-      "reasons": [
-        "jump_7d"
-      ],
-      "in_kev": false,
-      "kev_added": "",
-      "ransomware": false,
-      "product": ""
-    },
-    {
-      "cve": "CVE-2026-129245",
-      "epss": 0.21634,
-      "pct": 0.97721,
-      "epss_1d": 0.21634,
-      "epss_7d": null,
-      "pct_7d": null,
-      "d1": 0.0,
-      "d7": null,
-      "reasons": [
-        "new_cve_high"
-      ],
-      "in_kev": false,
-      "kev_added": "",
-      "ransomware": false,
-      "product": ""
-    },
-    {
-      "cve": "CVE-2026-121827",
-      "epss": 0.13015,
-      "pct": 0.9649,
-      "epss_1d": 0.13015,
-      "epss_7d": null,
-      "pct_7d": null,
-      "d1": 0.0,
-      "d7": null,
-      "reasons": [
-        "new_cve_high"
-      ],
-      "in_kev": false,
-      "kev_added": "",
-      "ransomware": false,
-      "product": ""
-    },
-    {
-      "cve": "CVE-2026-145705",
-      "epss": 0.10903,
-      "pct": 0.96049,
-      "epss_1d": 0.01317,
-      "epss_7d": null,
-      "pct_7d": null,
-      "d1": 0.09586,
-      "d7": null,
-      "reasons": [
-        "new_cve_high"
-      ],
-      "in_kev": false,
-      "kev_added": "",
-      "ransomware": false,
-      "product": ""
-    },
-    {
-      "cve": "CVE-2026-130196",
-      "epss": 0.10783,
-      "pct": 0.96015,
-      "epss_1d": 0.10783,
-      "epss_7d": null,
-      "pct_7d": null,
-      "d1": 0.0,
-      "d7": null,
-      "reasons": [
-        "new_cve_high"
-      ],
-      "in_kev": false,
-      "kev_added": "",
-      "ransomware": false,
-      "product": ""
-    }
-  ],
-  "epss_jump_in_kev": [
-    {
-      "cve": "CVE-2026-142748",
-      "epss": 0.99064,
-      "pct": 0.99933,
-      "epss_1d": 0.09176,
-      "epss_7d": null,
-      "pct_7d": null,
-      "d1": 0.89888,
-      "d7": null,
-      "reasons": [
-        "jump_1d",
-        "new_cve_high"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-12-09",
-      "ransomware": true,
-      "product": "Microsoft .NET Framework"
-    },
-    {
-      "cve": "CVE-2026-136716",
-      "epss": 0.55343,
-      "pct": 0.99065,
-      "epss_1d": 0.55343,
-      "epss_7d": 0.05559,
-      "pct_7d": 0.93058,
-      "d1": 0.0,
-      "d7": 0.49783999999999995,
-      "reasons": [
-        "jump_7d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-11-27",
-      "ransomware": false,
-      "product": "Drupal Core"
-    },
-    {
-      "cve": "CVE-2026-80325",
-      "epss": 0.32436,
-      "pct": 0.98394,
-      "epss_1d": 0.32436,
-      "epss_7d": 0.00697,
-      "pct_7d": 0.54428,
-      "d1": 0.0,
-      "d7": 0.31739,
-      "reasons": [
-        "jump_7d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-12-04",
-      "ransomware": false,
-      "product": "Ping Identity PingIDM"
-    },
-    {
-      "cve": "CVE-2023-25915",
-      "epss": 0.28316,
-      "pct": 0.98187,
-      "epss_1d": 0.02964,
-      "epss_7d": 0.0294,
-      "pct_7d": 0.87543,
-      "d1": 0.25352,
-      "d7": 0.25376000000000004,
-      "reasons": [
-        "jump_1d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-11-25",
-      "ransomware": false,
-      "product": "Danfoss AK-SM 800A Series"
-    },
-    {
-      "cve": "CVE-2026-72530",
-      "epss": 0.27466,
-      "pct": 0.98138,
-      "epss_1d": 0.02193,
-      "epss_7d": 0.02193,
-      "pct_7d": 0.83046,
-      "d1": 0.25273,
-      "d7": 0.25273,
-      "reasons": [
-        "jump_1d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-08-20",
-      "ransomware": false,
-      "product": "TrueConf Server"
-    }
-  ],
+  "epss_jump_not_in_kev": [],
+  "epss_jump_in_kev": [],
   "kev_new_7d": [
     {
       "cve": "CVE-2026-136858",
@@ -273,12 +101,6 @@
       "dateAdded": "2026-12-04",
       "product": "Ping Identity PingIDM",
       "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-87887",
-      "dateAdded": "2026-12-03",
-      "product": "Acronis Acronis Backup",
-      "ransomware": false
     }
   ],
   "kev_low_epss": [
@@ -286,37 +108,31 @@
       "cve": "CVE-2026-147577",
       "dateAdded": "2026-12-10",
       "product": "Fortinet FortiAnalyzer and FortiManager",
-      "epss": 0.00991
+      "epss": 0.04002
     },
     {
-      "cve": "CVE-2026-136858",
+      "cve": "CVE-2026-105519",
       "dateAdded": "2026-12-10",
-      "product": "JetBrains TeamCity",
-      "epss": 0.01662
+      "product": "Microsoft Windows",
+      "epss": 0.09476
     },
     {
       "cve": "CVE-2026-0342",
       "dateAdded": "2026-12-10",
       "product": "Palo Alto Networks PAN-OS",
-      "epss": 0.00426
+      "epss": 0.01611
     },
     {
       "cve": "CVE-2026-52910",
       "dateAdded": "2026-12-09",
       "product": "Linux Kernel",
-      "epss": 0.00407
+      "epss": 0.0036
     },
     {
       "cve": "CVE-2026-23871",
       "dateAdded": "2026-12-09",
       "product": "Meta Platforms WhatsApp",
-      "epss": 0.01474
-    },
-    {
-      "cve": "CVE-2026-145717",
-      "dateAdded": "2026-12-09",
-      "product": "F5 BIG-IP APM",
-      "epss": 0.04357
+      "epss": 0.01586
     },
     {
       "cve": "CVE-2026-144435",
@@ -328,13 +144,7 @@
       "cve": "CVE-2026-131530",
       "dateAdded": "2026-12-09",
       "product": "Cisco Secure Email Gateway",
-      "epss": 0.02379
-    },
-    {
-      "cve": "CVE-2026-145693",
-      "dateAdded": "2026-12-07",
-      "product": "Microsoft Exchange Server",
-      "epss": 0.03058
+      "epss": 0.09974
     },
     {
       "cve": "CVE-2026-80326",
@@ -443,24 +253,6 @@
       "dateAdded": "2026-11-13",
       "product": "Check Point Multiple Products",
       "epss": 0.03269
-    },
-    {
-      "cve": "CVE-2026-20320",
-      "dateAdded": "2026-11-10",
-      "product": "Cisco BroadWorks",
-      "epss": 0.02678
-    },
-    {
-      "cve": "CVE-2026-125350",
-      "dateAdded": "2026-11-10",
-      "product": "Google Chromium",
-      "epss": 0.068
-    },
-    {
-      "cve": "CVE-2026-111793",
-      "dateAdded": "2026-11-10",
-      "product": "Openwave Messaging Limited Webtop Media Transcoder",
-      "epss": 0.01316
     }
   ]
 }

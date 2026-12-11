@@ -1,0 +1,258 @@
+{
+  "date": "2026-12-11",
+  "baseline_1d": null,
+  "baseline_7d": null,
+  "model_version": "v2026.06.15",
+  "warnings": [
+    "2026-12-11 整批重算：397 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-11 為基準。",
+    "今天本身是重算日，只輸出 KEV 相關清單；明天起恢復漲幅判斷。"
+  ],
+  "kev_ok": true,
+  "kev_count": 1825,
+  "thresholds": {
+    "jump_1d": 0.2,
+    "jump_7d": 0.3,
+    "new_cve_min": 0.1,
+    "floor": 0.1
+  },
+  "epss_jump_not_in_kev": [],
+  "epss_jump_in_kev": [],
+  "kev_new_7d": [
+    {
+      "cve": "CVE-2026-136858",
+      "dateAdded": "2026-12-10",
+      "product": "JetBrains TeamCity",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-147577",
+      "dateAdded": "2026-12-10",
+      "product": "Fortinet FortiAnalyzer and FortiManager",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "dateAdded": "2026-12-10",
+      "product": "Palo Alto Networks PAN-OS",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "dateAdded": "2026-12-10",
+      "product": "Microsoft Windows",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "dateAdded": "2026-12-09",
+      "product": "Meta Platforms WhatsApp",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-52910",
+      "dateAdded": "2026-12-09",
+      "product": "Linux Kernel",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-142748",
+      "dateAdded": "2026-12-09",
+      "product": "Microsoft .NET Framework",
+      "ransomware": true
+    },
+    {
+      "cve": "CVE-2026-145717",
+      "dateAdded": "2026-12-09",
+      "product": "F5 BIG-IP APM",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-144435",
+      "dateAdded": "2026-12-09",
+      "product": "F5 AI Guardrails and Red Team",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-131530",
+      "dateAdded": "2026-12-09",
+      "product": "Cisco Secure Email Gateway",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-145693",
+      "dateAdded": "2026-12-07",
+      "product": "Microsoft Exchange Server",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-139934",
+      "dateAdded": "2026-12-04",
+      "product": "Microsoft Azure API Management (APIM)",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-80325",
+      "dateAdded": "2026-12-04",
+      "product": "Ping Identity PingIDM",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "dateAdded": "2026-12-04",
+      "product": "Ping Identity PingIDM",
+      "ransomware": false
+    }
+  ],
+  "kev_low_epss": [
+    {
+      "cve": "CVE-2026-147577",
+      "dateAdded": "2026-12-10",
+      "product": "Fortinet FortiAnalyzer and FortiManager",
+      "epss": 0.04002
+    },
+    {
+      "cve": "CVE-2026-105519",
+      "dateAdded": "2026-12-10",
+      "product": "Microsoft Windows",
+      "epss": 0.09476
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "dateAdded": "2026-12-10",
+      "product": "Palo Alto Networks PAN-OS",
+      "epss": 0.01611
+    },
+    {
+      "cve": "CVE-2026-52910",
+      "dateAdded": "2026-12-09",
+      "product": "Linux Kernel",
+      "epss": 0.0036
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "dateAdded": "2026-12-09",
+      "product": "Meta Platforms WhatsApp",
+      "epss": 0.01586
+    },
+    {
+      "cve": "CVE-2026-144435",
+      "dateAdded": "2026-12-09",
+      "product": "F5 AI Guardrails and Red Team",
+      "epss": 0.0249
+    },
+    {
+      "cve": "CVE-2026-131530",
+      "dateAdded": "2026-12-09",
+      "product": "Cisco Secure Email Gateway",
+      "epss": 0.09974
+    },
+    {
+      "cve": "CVE-2026-80326",
+      "dateAdded": "2026-12-04",
+      "product": "Ping Identity PingIDM",
+      "epss": 0.02527
+    },
+    {
+      "cve": "CVE-2026-139934",
+      "dateAdded": "2026-12-04",
+      "product": "Microsoft Azure API Management (APIM)",
+      "epss": 0.09728
+    },
+    {
+      "cve": "CVE-2026-87887",
+      "dateAdded": "2026-12-03",
+      "product": "Acronis Acronis Backup",
+      "epss": 0.04833
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "dateAdded": "2026-11-30",
+      "product": "TYPO3 TYPO3 CMS",
+      "epss": 0.0092
+    },
+    {
+      "cve": "CVE-2026-133324",
+      "dateAdded": "2026-11-25",
+      "product": "Mitel MiCollab",
+      "epss": 0.00973
+    },
+    {
+      "cve": "CVE-2026-133311",
+      "dateAdded": "2026-11-25",
+      "product": "Mitel MiCollab",
+      "epss": 0.01128
+    },
+    {
+      "cve": "CVE-2026-133303",
+      "dateAdded": "2026-11-25",
+      "product": "Mitel MiCollab",
+      "epss": 0.01551
+    },
+    {
+      "cve": "CVE-2026-133275",
+      "dateAdded": "2026-11-25",
+      "product": "Mitel MiCollab",
+      "epss": 0.00903
+    },
+    {
+      "cve": "CVE-2026-103406",
+      "dateAdded": "2026-11-25",
+      "product": "Hewlett Packard Enterprise (HPE) Juniper Session Smart Conductor and Session Smart Router",
+      "epss": 0.01822
+    },
+    {
+      "cve": "CVE-2025-41450",
+      "dateAdded": "2026-11-25",
+      "product": "Danfoss AK-SM 800A Series",
+      "epss": 0.05092
+    },
+    {
+      "cve": "CVE-2026-132224",
+      "dateAdded": "2026-11-24",
+      "product": "Optimizely Web Experimentation",
+      "epss": 0.01121
+    },
+    {
+      "cve": "CVE-2026-131914",
+      "dateAdded": "2026-11-24",
+      "product": "Idunno AntiCsrf",
+      "epss": 0.04238
+    },
+    {
+      "cve": "CVE-2026-134624",
+      "dateAdded": "2026-11-23",
+      "product": "N-able MailAssure",
+      "epss": 0.0186
+    },
+    {
+      "cve": "CVE-2026-76466",
+      "dateAdded": "2026-11-20",
+      "product": "Cisco Expressway Series",
+      "epss": 0.02697
+    },
+    {
+      "cve": "CVE-2026-123890",
+      "dateAdded": "2026-11-20",
+      "product": "Broadcom VMware vCenter",
+      "epss": 0.0493
+    },
+    {
+      "cve": "CVE-2025-42884",
+      "dateAdded": "2026-11-20",
+      "product": "SAP NetWeaver",
+      "epss": 0.01102
+    },
+    {
+      "cve": "CVE-2024-10441",
+      "dateAdded": "2026-11-18",
+      "product": "Synology DiskStation Manager (DSM)",
+      "epss": 0.0309
+    },
+    {
+      "cve": "CVE-2026-123039",
+      "dateAdded": "2026-11-13",
+      "product": "Check Point Multiple Products",
+      "epss": 0.03269
+    }
+  ]
+}
