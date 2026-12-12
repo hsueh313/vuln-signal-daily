@@ -1,12 +1,10 @@
 {
-  "date": "2026-12-11",
-  "baseline_1d": null,
-  "baseline_7d": null,
+  "date": "2026-12-12",
+  "baseline_1d": "2026-12-11",
+  "baseline_7d": "2026-12-11",
   "model_version": "v2026.06.15",
   "warnings": [
-    "今天（2026-12-12）的 EPSS 尚未發布，報告日期為 2026-12-11。",
-    "2026-12-11 整批重算：397 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-11 為基準。",
-    "今天本身是重算日，只輸出 KEV 相關清單；明天起恢復漲幅判斷。"
+    "2026-12-11 整批重算：397 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-11 為基準。"
   ],
   "kev_ok": true,
   "kev_count": 1826,
@@ -17,7 +15,26 @@
     "floor": 0.1
   },
   "epss_jump_not_in_kev": [],
-  "epss_jump_in_kev": [],
+  "epss_jump_in_kev": [
+    {
+      "cve": "CVE-2026-105519",
+      "epss": 0.55467,
+      "pct": 0.99101,
+      "epss_1d": 0.09476,
+      "epss_7d": 0.09476,
+      "pct_7d": 0.95683,
+      "d1": 0.45991,
+      "d7": 0.45991,
+      "reasons": [
+        "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-12-10",
+      "ransomware": false,
+      "product": "Microsoft Windows"
+    }
+  ],
   "kev_new_7d": [
     {
       "cve": "CVE-2026-140097",
@@ -90,24 +107,6 @@
       "dateAdded": "2026-12-07",
       "product": "Microsoft Exchange Server",
       "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-139934",
-      "dateAdded": "2026-12-04",
-      "product": "Microsoft Azure API Management (APIM)",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-80325",
-      "dateAdded": "2026-12-04",
-      "product": "Ping Identity PingIDM",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-80326",
-      "dateAdded": "2026-12-04",
-      "product": "Ping Identity PingIDM",
-      "ransomware": false
     }
   ],
   "kev_low_epss": [
@@ -115,19 +114,13 @@
       "cve": "CVE-2026-140097",
       "dateAdded": "2026-12-11",
       "product": "Vite Vite",
-      "epss": 0.0233
+      "epss": 0.04621
     },
     {
       "cve": "CVE-2026-147577",
       "dateAdded": "2026-12-10",
       "product": "Fortinet FortiAnalyzer and FortiManager",
       "epss": 0.04002
-    },
-    {
-      "cve": "CVE-2026-105519",
-      "dateAdded": "2026-12-10",
-      "product": "Microsoft Windows",
-      "epss": 0.09476
     },
     {
       "cve": "CVE-2026-0342",
@@ -139,7 +132,7 @@
       "cve": "CVE-2026-52910",
       "dateAdded": "2026-12-09",
       "product": "Linux Kernel",
-      "epss": 0.0036
+      "epss": 0.00665
     },
     {
       "cve": "CVE-2026-23871",
@@ -242,12 +235,6 @@
       "dateAdded": "2026-11-20",
       "product": "Cisco Expressway Series",
       "epss": 0.02697
-    },
-    {
-      "cve": "CVE-2026-123890",
-      "dateAdded": "2026-11-20",
-      "product": "Broadcom VMware vCenter",
-      "epss": 0.0493
     },
     {
       "cve": "CVE-2025-42884",
