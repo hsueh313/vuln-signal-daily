@@ -4,6 +4,7 @@
 - 模型版本：v2026.06.15
 - 門檻：1d ≥ 0.2、7d ≥ 0.3、新 CVE ≥ 0.1，且分數 ≥ 0.1
 
+> ⚠ 今天（2026-12-12）的 EPSS 尚未發布，報告日期為 2026-12-11。
 > ⚠ 2026-12-11 整批重算：397 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-11 為基準。
 > ⚠ 今天本身是重算日，只輸出 KEV 相關清單；明天起恢復漲幅判斷。
 
@@ -15,10 +16,11 @@
 
 （無）
 
-## 3. KEV 近 7 天新增：14 筆
+## 3. KEV 近 7 天新增：15 筆
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
+| CVE-2026-140097 | 2026-12-11 | Vite Vite |  | 0.023 |
 | CVE-2026-136858 | 2026-12-10 | JetBrains TeamCity |  | 0.108 |
 | CVE-2026-147577 | 2026-12-10 | Fortinet FortiAnalyzer and FortiManager |  | 0.040 |
 | CVE-2026-0342 | 2026-12-10 | Palo Alto Networks PAN-OS |  | 0.016 |
@@ -34,10 +36,11 @@
 | CVE-2026-80325 | 2026-12-04 | Ping Identity PingIDM |  | 0.324 |
 | CVE-2026-80326 | 2026-12-04 | Ping Identity PingIDM |  | 0.025 |
 
-## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：25 筆
+## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：26 筆
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
+| CVE-2026-140097 | 2026-12-11 | Vite Vite | 0.023 |
 | CVE-2026-147577 | 2026-12-10 | Fortinet FortiAnalyzer and FortiManager | 0.040 |
 | CVE-2026-105519 | 2026-12-10 | Microsoft Windows | 0.095 |
 | CVE-2026-0342 | 2026-12-10 | Palo Alto Networks PAN-OS | 0.016 |
