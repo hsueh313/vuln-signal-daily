@@ -1,0 +1,4 @@
+cve,epss,epss_1d,epss_7d,delta_1d,delta_7d,pct,pct_7d,reasons,in_kev,kev_added,ransomware,kev_product
+CVE-2026-145705,0.73983,0.12928,0.12928,0.6105499999999999,0.6105499999999999,0.99516,0.96536,jump_1d|jump_7d,False,,False,
+CVE-2026-105519,0.55467,0.55467,0.09476,0.0,0.45991,0.99101,0.95683,jump_7d,True,2026-12-10,False,Microsoft Windows
+CVE-2023-28434,0.3265,0.06521,0.06521,0.26129,0.26129,0.9844,0.94105,jump_1d,True,2023-09-19,False,MinIO MinIO
