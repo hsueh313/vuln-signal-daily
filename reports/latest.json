@@ -1,11 +1,12 @@
 {
-  "date": "2026-12-14",
-  "baseline_1d": "2026-12-13",
-  "baseline_7d": "2026-12-11",
+  "date": "2026-12-15",
+  "baseline_1d": null,
+  "baseline_7d": null,
   "model_version": "v2026.06.15",
   "warnings": [
-    "今天（2026-12-15）的 EPSS 尚未發布，報告日期為 2026-12-14。",
-    "2026-12-11 整批重算：397 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-11 為基準。"
+    "2026-12-11 整批重算：397 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-11 為基準。",
+    "2026-12-15 整批重算：361 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-15 為基準。",
+    "今天本身是重算日，只輸出 KEV 相關清單；明天起恢復漲幅判斷。"
   ],
   "kev_ok": true,
   "kev_count": 1826,
@@ -15,61 +16,8 @@
     "new_cve_min": 0.1,
     "floor": 0.1
   },
-  "epss_jump_not_in_kev": [
-    {
-      "cve": "CVE-2026-145705",
-      "epss": 0.73983,
-      "pct": 0.99516,
-      "epss_1d": 0.73983,
-      "epss_7d": 0.12928,
-      "pct_7d": 0.96536,
-      "d1": 0.0,
-      "d7": 0.6105499999999999,
-      "reasons": [
-        "jump_7d"
-      ],
-      "in_kev": false,
-      "kev_added": "",
-      "ransomware": false,
-      "product": ""
-    },
-    {
-      "cve": "CVE-2026-151073",
-      "epss": 0.1015,
-      "pct": 0.95905,
-      "epss_1d": null,
-      "epss_7d": null,
-      "pct_7d": null,
-      "d1": null,
-      "d7": null,
-      "reasons": [
-        "new_cve_high"
-      ],
-      "in_kev": false,
-      "kev_added": "",
-      "ransomware": false,
-      "product": ""
-    }
-  ],
-  "epss_jump_in_kev": [
-    {
-      "cve": "CVE-2026-105519",
-      "epss": 0.55467,
-      "pct": 0.99101,
-      "epss_1d": 0.55467,
-      "epss_7d": 0.09476,
-      "pct_7d": 0.95683,
-      "d1": 0.0,
-      "d7": 0.45991,
-      "reasons": [
-        "jump_7d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-12-10",
-      "ransomware": false,
-      "product": "Microsoft Windows"
-    }
-  ],
+  "epss_jump_not_in_kev": [],
+  "epss_jump_in_kev": [],
   "kev_new_7d": [
     {
       "cve": "CVE-2026-140097",
@@ -136,12 +84,6 @@
       "dateAdded": "2026-12-09",
       "product": "Cisco Secure Email Gateway",
       "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-145693",
-      "dateAdded": "2026-12-07",
-      "product": "Microsoft Exchange Server",
-      "ransomware": false
     }
   ],
   "kev_low_epss": [
@@ -149,7 +91,7 @@
       "cve": "CVE-2026-140097",
       "dateAdded": "2026-12-11",
       "product": "Vite Vite",
-      "epss": 0.04264
+      "epss": 0.04779
     },
     {
       "cve": "CVE-2026-147577",
@@ -173,13 +115,13 @@
       "cve": "CVE-2026-23871",
       "dateAdded": "2026-12-09",
       "product": "Meta Platforms WhatsApp",
-      "epss": 0.01586
+      "epss": 0.02656
     },
     {
       "cve": "CVE-2026-144435",
       "dateAdded": "2026-12-09",
       "product": "F5 AI Guardrails and Red Team",
-      "epss": 0.0249
+      "epss": 0.05105
     },
     {
       "cve": "CVE-2026-131530",
@@ -192,12 +134,6 @@
       "dateAdded": "2026-12-04",
       "product": "Ping Identity PingIDM",
       "epss": 0.02527
-    },
-    {
-      "cve": "CVE-2026-139934",
-      "dateAdded": "2026-12-04",
-      "product": "Microsoft Azure API Management (APIM)",
-      "epss": 0.09728
     },
     {
       "cve": "CVE-2026-87887",
