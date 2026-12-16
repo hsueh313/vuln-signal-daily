@@ -8,7 +8,7 @@
     "2026-12-15 整批重算：361 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-15 為基準。"
   ],
   "kev_ok": true,
-  "kev_count": 1828,
+  "kev_count": 1850,
   "thresholds": {
     "jump_1d": 0.2,
     "jump_7d": 0.3,
@@ -72,6 +72,138 @@
     }
   ],
   "kev_new_7d": [
+    {
+      "cve": "CVE-2022-32793",
+      "dateAdded": "2026-12-16",
+      "product": "Apple Multiple Products",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2022-26771",
+      "dateAdded": "2026-12-16",
+      "product": "Apple Multiple Products",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2024-3157",
+      "dateAdded": "2026-12-16",
+      "product": "Google Chromium",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-120017",
+      "dateAdded": "2026-12-16",
+      "product": "SAP NetWeaver AS ABAP and ABAP Platform",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2025-29927",
+      "dateAdded": "2026-12-16",
+      "product": "Vercel Next.js",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-86934",
+      "dateAdded": "2026-12-16",
+      "product": "Claris FileMaker Server",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-58072",
+      "dateAdded": "2026-12-16",
+      "product": "Veeam Service Provider Console",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-58073",
+      "dateAdded": "2026-12-16",
+      "product": "Veeam Service Provider Console",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-41225",
+      "dateAdded": "2026-12-16",
+      "product": "F5 BIG-IP",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2025-54249",
+      "dateAdded": "2026-12-16",
+      "product": "Adobe Experience Manager",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2025-4576",
+      "dateAdded": "2026-12-16",
+      "product": "Liferay Portal and DXP",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2025-4123",
+      "dateAdded": "2026-12-16",
+      "product": "Grafana Grafana",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2025-4388",
+      "dateAdded": "2026-12-16",
+      "product": "Liferay Portal and DXP",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2025-46337",
+      "dateAdded": "2026-12-16",
+      "product": "ADOdb ADOdb",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2024-38474",
+      "dateAdded": "2026-12-16",
+      "product": "Apache HTTP Server",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2024-25608",
+      "dateAdded": "2026-12-16",
+      "product": "Liferay Portal and DXP",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2024-37152",
+      "dateAdded": "2026-12-16",
+      "product": "Argo Project Argo CD",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2023-45648",
+      "dateAdded": "2026-12-16",
+      "product": "Apache Tomcat",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2022-0342",
+      "dateAdded": "2026-12-16",
+      "product": "Zyxel Multiple Firewalls",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-142383",
+      "dateAdded": "2026-12-16",
+      "product": "Fortinet FortiWeb",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-131524",
+      "dateAdded": "2026-12-16",
+      "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-145705",
+      "dateAdded": "2026-12-16",
+      "product": "Microsoft Windows",
+      "ransomware": false
+    },
     {
       "cve": "CVE-2026-142119",
       "dateAdded": "2026-12-15",
@@ -152,6 +284,108 @@
     }
   ],
   "kev_low_epss": [
+    {
+      "cve": "CVE-2026-86934",
+      "dateAdded": "2026-12-16",
+      "product": "Claris FileMaker Server",
+      "epss": 0.00315
+    },
+    {
+      "cve": "CVE-2026-58073",
+      "dateAdded": "2026-12-16",
+      "product": "Veeam Service Provider Console",
+      "epss": 0.00317
+    },
+    {
+      "cve": "CVE-2026-58072",
+      "dateAdded": "2026-12-16",
+      "product": "Veeam Service Provider Console",
+      "epss": 0.00474
+    },
+    {
+      "cve": "CVE-2026-41225",
+      "dateAdded": "2026-12-16",
+      "product": "F5 BIG-IP",
+      "epss": 0.00367
+    },
+    {
+      "cve": "CVE-2026-142383",
+      "dateAdded": "2026-12-16",
+      "product": "Fortinet FortiWeb",
+      "epss": 0.02469
+    },
+    {
+      "cve": "CVE-2026-120017",
+      "dateAdded": "2026-12-16",
+      "product": "SAP NetWeaver AS ABAP and ABAP Platform",
+      "epss": 0.0044
+    },
+    {
+      "cve": "CVE-2025-54249",
+      "dateAdded": "2026-12-16",
+      "product": "Adobe Experience Manager",
+      "epss": 0.02248
+    },
+    {
+      "cve": "CVE-2025-46337",
+      "dateAdded": "2026-12-16",
+      "product": "ADOdb ADOdb",
+      "epss": 0.00771
+    },
+    {
+      "cve": "CVE-2025-4576",
+      "dateAdded": "2026-12-16",
+      "product": "Liferay Portal and DXP",
+      "epss": 0.00648
+    },
+    {
+      "cve": "CVE-2025-4388",
+      "dateAdded": "2026-12-16",
+      "product": "Liferay Portal and DXP",
+      "epss": 0.03895
+    },
+    {
+      "cve": "CVE-2024-38474",
+      "dateAdded": "2026-12-16",
+      "product": "Apache HTTP Server",
+      "epss": 0.02456
+    },
+    {
+      "cve": "CVE-2024-37152",
+      "dateAdded": "2026-12-16",
+      "product": "Argo Project Argo CD",
+      "epss": 0.02348
+    },
+    {
+      "cve": "CVE-2024-3157",
+      "dateAdded": "2026-12-16",
+      "product": "Google Chromium",
+      "epss": 0.00857
+    },
+    {
+      "cve": "CVE-2024-25608",
+      "dateAdded": "2026-12-16",
+      "product": "Liferay Portal and DXP",
+      "epss": 0.00968
+    },
+    {
+      "cve": "CVE-2023-45648",
+      "dateAdded": "2026-12-16",
+      "product": "Apache Tomcat",
+      "epss": 0.05883
+    },
+    {
+      "cve": "CVE-2022-32793",
+      "dateAdded": "2026-12-16",
+      "product": "Apple Multiple Products",
+      "epss": 0.0119
+    },
+    {
+      "cve": "CVE-2022-26771",
+      "dateAdded": "2026-12-16",
+      "product": "Apple Multiple Products",
+      "epss": 0.01104
+    },
     {
       "cve": "CVE-2026-147577",
       "dateAdded": "2026-12-10",

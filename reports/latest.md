@@ -19,10 +19,32 @@
 | [CVE-2026-140097](https://nvd.nist.gov/vuln/detail/CVE-2026-140097) | 0.564 | 0.048 | 0.048 | 0.516 | 0.92→0.99 | jump_1d,jump_7d | KEV 2026-12-11 |
 | [CVE-2026-142119](https://nvd.nist.gov/vuln/detail/CVE-2026-142119) | 0.265 | 0.059 | 0.059 | 0.206 | 0.94→0.98 | jump_1d | KEV 2026-12-15 |
 
-## 3. KEV 近 7 天新增：13 筆
+## 3. KEV 近 7 天新增：35 筆
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
+| CVE-2022-32793 | 2026-12-16 | Apple Multiple Products |  | 0.012 |
+| CVE-2022-26771 | 2026-12-16 | Apple Multiple Products |  | 0.011 |
+| CVE-2024-3157 | 2026-12-16 | Google Chromium |  | 0.009 |
+| CVE-2026-120017 | 2026-12-16 | SAP NetWeaver AS ABAP and ABAP Platform |  | 0.004 |
+| CVE-2025-29927 | 2026-12-16 | Vercel Next.js |  | 0.992 |
+| CVE-2026-86934 | 2026-12-16 | Claris FileMaker Server |  | 0.003 |
+| CVE-2026-58072 | 2026-12-16 | Veeam Service Provider Console |  | 0.005 |
+| CVE-2026-58073 | 2026-12-16 | Veeam Service Provider Console |  | 0.003 |
+| CVE-2026-41225 | 2026-12-16 | F5 BIG-IP |  | 0.004 |
+| CVE-2025-54249 | 2026-12-16 | Adobe Experience Manager |  | 0.022 |
+| CVE-2025-4576 | 2026-12-16 | Liferay Portal and DXP |  | 0.006 |
+| CVE-2025-4123 | 2026-12-16 | Grafana Grafana |  | 0.974 |
+| CVE-2025-4388 | 2026-12-16 | Liferay Portal and DXP |  | 0.039 |
+| CVE-2025-46337 | 2026-12-16 | ADOdb ADOdb |  | 0.008 |
+| CVE-2024-38474 | 2026-12-16 | Apache HTTP Server |  | 0.025 |
+| CVE-2024-25608 | 2026-12-16 | Liferay Portal and DXP |  | 0.010 |
+| CVE-2024-37152 | 2026-12-16 | Argo Project Argo CD |  | 0.023 |
+| CVE-2023-45648 | 2026-12-16 | Apache Tomcat |  | 0.059 |
+| CVE-2022-0342 | 2026-12-16 | Zyxel Multiple Firewalls |  | 0.949 |
+| CVE-2026-142383 | 2026-12-16 | Fortinet FortiWeb |  | 0.025 |
+| CVE-2026-131524 | 2026-12-16 | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software |  | - |
+| CVE-2026-145705 | 2026-12-16 | Microsoft Windows |  | 0.769 |
 | CVE-2026-142119 | 2026-12-15 | ONLYOFFICE Workspace |  | 0.265 |
 | CVE-2026-123903 | 2026-12-15 | Broadcom VMware vCenter Server |  | 0.852 |
 | CVE-2026-140097 | 2026-12-11 | Vite Vite |  | 0.564 |
@@ -37,10 +59,27 @@
 | CVE-2026-144435 | 2026-12-09 | F5 AI Guardrails and Red Team |  | 0.051 |
 | CVE-2026-131530 | 2026-12-09 | Cisco Secure Email Gateway |  | 0.100 |
 
-## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：21 筆
+## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：38 筆
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
+| CVE-2026-86934 | 2026-12-16 | Claris FileMaker Server | 0.003 |
+| CVE-2026-58073 | 2026-12-16 | Veeam Service Provider Console | 0.003 |
+| CVE-2026-58072 | 2026-12-16 | Veeam Service Provider Console | 0.005 |
+| CVE-2026-41225 | 2026-12-16 | F5 BIG-IP | 0.004 |
+| CVE-2026-142383 | 2026-12-16 | Fortinet FortiWeb | 0.025 |
+| CVE-2026-120017 | 2026-12-16 | SAP NetWeaver AS ABAP and ABAP Platform | 0.004 |
+| CVE-2025-54249 | 2026-12-16 | Adobe Experience Manager | 0.022 |
+| CVE-2025-46337 | 2026-12-16 | ADOdb ADOdb | 0.008 |
+| CVE-2025-4576 | 2026-12-16 | Liferay Portal and DXP | 0.006 |
+| CVE-2025-4388 | 2026-12-16 | Liferay Portal and DXP | 0.039 |
+| CVE-2024-38474 | 2026-12-16 | Apache HTTP Server | 0.025 |
+| CVE-2024-37152 | 2026-12-16 | Argo Project Argo CD | 0.023 |
+| CVE-2024-3157 | 2026-12-16 | Google Chromium | 0.009 |
+| CVE-2024-25608 | 2026-12-16 | Liferay Portal and DXP | 0.010 |
+| CVE-2023-45648 | 2026-12-16 | Apache Tomcat | 0.059 |
+| CVE-2022-32793 | 2026-12-16 | Apple Multiple Products | 0.012 |
+| CVE-2022-26771 | 2026-12-16 | Apple Multiple Products | 0.011 |
 | CVE-2026-147577 | 2026-12-10 | Fortinet FortiAnalyzer and FortiManager | 0.040 |
 | CVE-2026-0342 | 2026-12-10 | Palo Alto Networks PAN-OS | 0.043 |
 | CVE-2026-52910 | 2026-12-09 | Linux Kernel | 0.007 |
