@@ -4,12 +4,13 @@
   "baseline_7d": null,
   "model_version": "v2026.06.15",
   "warnings": [
+    "今天（2026-12-16）的 EPSS 尚未發布，報告日期為 2026-12-15。",
     "2026-12-11 整批重算：397 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-11 為基準。",
     "2026-12-15 整批重算：361 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-15 為基準。",
     "今天本身是重算日，只輸出 KEV 相關清單；明天起恢復漲幅判斷。"
   ],
   "kev_ok": true,
-  "kev_count": 1826,
+  "kev_count": 1828,
   "thresholds": {
     "jump_1d": 0.2,
     "jump_7d": 0.3,
@@ -19,6 +20,18 @@
   "epss_jump_not_in_kev": [],
   "epss_jump_in_kev": [],
   "kev_new_7d": [
+    {
+      "cve": "CVE-2026-142119",
+      "dateAdded": "2026-12-15",
+      "product": "ONLYOFFICE Workspace",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-123903",
+      "dateAdded": "2026-12-15",
+      "product": "Broadcom VMware vCenter Server",
+      "ransomware": false
+    },
     {
       "cve": "CVE-2026-140097",
       "dateAdded": "2026-12-11",
@@ -87,6 +100,12 @@
     }
   ],
   "kev_low_epss": [
+    {
+      "cve": "CVE-2026-142119",
+      "dateAdded": "2026-12-15",
+      "product": "ONLYOFFICE Workspace",
+      "epss": 0.05861
+    },
     {
       "cve": "CVE-2026-140097",
       "dateAdded": "2026-12-11",

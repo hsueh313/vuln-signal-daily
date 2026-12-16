@@ -4,6 +4,7 @@
 - 模型版本：v2026.06.15
 - 門檻：1d ≥ 0.2、7d ≥ 0.3、新 CVE ≥ 0.1，且分數 ≥ 0.1
 
+> ⚠ 今天（2026-12-16）的 EPSS 尚未發布，報告日期為 2026-12-15。
 > ⚠ 2026-12-11 整批重算：397 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-11 為基準。
 > ⚠ 2026-12-15 整批重算：361 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-15 為基準。
 > ⚠ 今天本身是重算日，只輸出 KEV 相關清單；明天起恢復漲幅判斷。
@@ -16,10 +17,12 @@
 
 （無）
 
-## 3. KEV 近 7 天新增：11 筆
+## 3. KEV 近 7 天新增：13 筆
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
+| CVE-2026-142119 | 2026-12-15 | ONLYOFFICE Workspace |  | 0.059 |
+| CVE-2026-123903 | 2026-12-15 | Broadcom VMware vCenter Server |  | 0.207 |
 | CVE-2026-140097 | 2026-12-11 | Vite Vite |  | 0.048 |
 | CVE-2026-136858 | 2026-12-10 | JetBrains TeamCity |  | 0.685 |
 | CVE-2026-147577 | 2026-12-10 | Fortinet FortiAnalyzer and FortiManager |  | 0.040 |
@@ -32,10 +35,11 @@
 | CVE-2026-144435 | 2026-12-09 | F5 AI Guardrails and Red Team |  | 0.051 |
 | CVE-2026-131530 | 2026-12-09 | Cisco Secure Email Gateway |  | 0.100 |
 
-## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：22 筆
+## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：23 筆
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
+| CVE-2026-142119 | 2026-12-15 | ONLYOFFICE Workspace | 0.059 |
 | CVE-2026-140097 | 2026-12-11 | Vite Vite | 0.048 |
 | CVE-2026-147577 | 2026-12-10 | Fortinet FortiAnalyzer and FortiManager | 0.040 |
 | CVE-2026-0342 | 2026-12-10 | Palo Alto Networks PAN-OS | 0.016 |
