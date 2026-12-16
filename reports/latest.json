@@ -1,13 +1,11 @@
 {
-  "date": "2026-12-15",
-  "baseline_1d": null,
-  "baseline_7d": null,
+  "date": "2026-12-16",
+  "baseline_1d": "2026-12-15",
+  "baseline_7d": "2026-12-15",
   "model_version": "v2026.06.15",
   "warnings": [
-    "今天（2026-12-16）的 EPSS 尚未發布，報告日期為 2026-12-15。",
     "2026-12-11 整批重算：397 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-11 為基準。",
-    "2026-12-15 整批重算：361 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-15 為基準。",
-    "今天本身是重算日，只輸出 KEV 相關清單；明天起恢復漲幅判斷。"
+    "2026-12-15 整批重算：361 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-15 為基準。"
   ],
   "kev_ok": true,
   "kev_count": 1828,
@@ -18,7 +16,61 @@
     "floor": 0.1
   },
   "epss_jump_not_in_kev": [],
-  "epss_jump_in_kev": [],
+  "epss_jump_in_kev": [
+    {
+      "cve": "CVE-2026-123903",
+      "epss": 0.8524,
+      "pct": 0.9972,
+      "epss_1d": 0.20709,
+      "epss_7d": 0.20709,
+      "pct_7d": 0.97637,
+      "d1": 0.64531,
+      "d7": 0.64531,
+      "reasons": [
+        "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-12-15",
+      "ransomware": false,
+      "product": "Broadcom VMware vCenter Server"
+    },
+    {
+      "cve": "CVE-2026-140097",
+      "epss": 0.56382,
+      "pct": 0.99093,
+      "epss_1d": 0.04779,
+      "epss_7d": 0.04779,
+      "pct_7d": 0.9229,
+      "d1": 0.51603,
+      "d7": 0.51603,
+      "reasons": [
+        "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-12-11",
+      "ransomware": false,
+      "product": "Vite Vite"
+    },
+    {
+      "cve": "CVE-2026-142119",
+      "epss": 0.26456,
+      "pct": 0.9809,
+      "epss_1d": 0.05861,
+      "epss_7d": 0.05861,
+      "pct_7d": 0.93503,
+      "d1": 0.20595000000000002,
+      "d7": 0.20595000000000002,
+      "reasons": [
+        "jump_1d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-12-15",
+      "ransomware": false,
+      "product": "ONLYOFFICE Workspace"
+    }
+  ],
   "kev_new_7d": [
     {
       "cve": "CVE-2026-142119",
@@ -101,18 +153,6 @@
   ],
   "kev_low_epss": [
     {
-      "cve": "CVE-2026-142119",
-      "dateAdded": "2026-12-15",
-      "product": "ONLYOFFICE Workspace",
-      "epss": 0.05861
-    },
-    {
-      "cve": "CVE-2026-140097",
-      "dateAdded": "2026-12-11",
-      "product": "Vite Vite",
-      "epss": 0.04779
-    },
-    {
       "cve": "CVE-2026-147577",
       "dateAdded": "2026-12-10",
       "product": "Fortinet FortiAnalyzer and FortiManager",
@@ -122,13 +162,13 @@
       "cve": "CVE-2026-0342",
       "dateAdded": "2026-12-10",
       "product": "Palo Alto Networks PAN-OS",
-      "epss": 0.01611
+      "epss": 0.04324
     },
     {
       "cve": "CVE-2026-52910",
       "dateAdded": "2026-12-09",
       "product": "Linux Kernel",
-      "epss": 0.00665
+      "epss": 0.00668
     },
     {
       "cve": "CVE-2026-23871",
@@ -152,7 +192,7 @@
       "cve": "CVE-2026-80326",
       "dateAdded": "2026-12-04",
       "product": "Ping Identity PingIDM",
-      "epss": 0.02527
+      "epss": 0.0253
     },
     {
       "cve": "CVE-2026-87887",

@@ -1,0 +1,4 @@
+cve,epss,epss_1d,epss_7d,delta_1d,delta_7d,pct,pct_7d,reasons,in_kev,kev_added,ransomware,kev_product
+CVE-2026-123903,0.8524,0.20709,0.20709,0.64531,0.64531,0.9972,0.97637,jump_1d|jump_7d,True,2026-12-15,False,Broadcom VMware vCenter Server
+CVE-2026-140097,0.56382,0.04779,0.04779,0.51603,0.51603,0.99093,0.9229,jump_1d|jump_7d,True,2026-12-11,False,Vite Vite
+CVE-2026-142119,0.26456,0.05861,0.05861,0.20595000000000002,0.20595000000000002,0.9809,0.93503,jump_1d,True,2026-12-15,False,ONLYOFFICE Workspace
