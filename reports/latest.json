@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-16",
-  "baseline_1d": "2026-12-15",
+  "date": "2026-12-17",
+  "baseline_1d": "2026-12-16",
   "baseline_7d": "2026-12-15",
   "model_version": "v2026.06.15",
   "warnings": [
@@ -19,15 +19,14 @@
   "epss_jump_in_kev": [
     {
       "cve": "CVE-2026-123903",
-      "epss": 0.8524,
-      "pct": 0.9972,
-      "epss_1d": 0.20709,
+      "epss": 0.85561,
+      "pct": 0.99727,
+      "epss_1d": 0.8524,
       "epss_7d": 0.20709,
       "pct_7d": 0.97637,
-      "d1": 0.64531,
-      "d7": 0.64531,
+      "d1": 0.003209999999999935,
+      "d7": 0.64852,
       "reasons": [
-        "jump_1d",
         "jump_7d"
       ],
       "in_kev": true,
@@ -36,16 +35,33 @@
       "product": "Broadcom VMware vCenter Server"
     },
     {
-      "cve": "CVE-2026-140097",
-      "epss": 0.56382,
-      "pct": 0.99093,
-      "epss_1d": 0.04779,
-      "epss_7d": 0.04779,
-      "pct_7d": 0.9229,
-      "d1": 0.51603,
-      "d7": 0.51603,
+      "cve": "CVE-2026-132165",
+      "epss": 0.77298,
+      "pct": 0.9957,
+      "epss_1d": 0.16849,
+      "epss_7d": 0.16849,
+      "pct_7d": 0.97181,
+      "d1": 0.60449,
+      "d7": 0.60449,
       "reasons": [
         "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-11-24",
+      "ransomware": false,
+      "product": "Drupal Core"
+    },
+    {
+      "cve": "CVE-2026-140097",
+      "epss": 0.59478,
+      "pct": 0.9916,
+      "epss_1d": 0.56382,
+      "epss_7d": 0.04779,
+      "pct_7d": 0.9229,
+      "d1": 0.030959999999999988,
+      "d7": 0.54699,
+      "reasons": [
         "jump_7d"
       ],
       "in_kev": true,
@@ -54,21 +70,39 @@
       "product": "Vite Vite"
     },
     {
-      "cve": "CVE-2026-142119",
-      "epss": 0.26456,
-      "pct": 0.9809,
-      "epss_1d": 0.05861,
-      "epss_7d": 0.05861,
-      "pct_7d": 0.93503,
-      "d1": 0.20595000000000002,
-      "d7": 0.20595000000000002,
+      "cve": "CVE-2026-94127",
+      "epss": 0.66638,
+      "pct": 0.99316,
+      "epss_1d": 0.34909,
+      "epss_7d": 0.34909,
+      "pct_7d": 0.98499,
+      "d1": 0.31728999999999996,
+      "d7": 0.31728999999999996,
+      "reasons": [
+        "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-09-22",
+      "ransomware": false,
+      "product": "F5 BIG-IP APM"
+    },
+    {
+      "cve": "CVE-2025-54249",
+      "epss": 0.24631,
+      "pct": 0.97979,
+      "epss_1d": 0.02248,
+      "epss_7d": 0.02248,
+      "pct_7d": 0.83738,
+      "d1": 0.22383,
+      "d7": 0.22383,
       "reasons": [
         "jump_1d"
       ],
       "in_kev": true,
-      "kev_added": "2026-12-15",
+      "kev_added": "2026-12-16",
       "ransomware": false,
-      "product": "ONLYOFFICE Workspace"
+      "product": "Adobe Experience Manager"
     }
   ],
   "kev_new_7d": [
@@ -245,42 +279,6 @@
       "dateAdded": "2026-12-10",
       "product": "Microsoft Windows",
       "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-23871",
-      "dateAdded": "2026-12-09",
-      "product": "Meta Platforms WhatsApp",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-52910",
-      "dateAdded": "2026-12-09",
-      "product": "Linux Kernel",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-142748",
-      "dateAdded": "2026-12-09",
-      "product": "Microsoft .NET Framework",
-      "ransomware": true
-    },
-    {
-      "cve": "CVE-2026-145717",
-      "dateAdded": "2026-12-09",
-      "product": "F5 BIG-IP APM",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-144435",
-      "dateAdded": "2026-12-09",
-      "product": "F5 AI Guardrails and Red Team",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-131530",
-      "dateAdded": "2026-12-09",
-      "product": "Cisco Secure Email Gateway",
-      "ransomware": false
     }
   ],
   "kev_low_epss": [
@@ -288,103 +286,85 @@
       "cve": "CVE-2026-86934",
       "dateAdded": "2026-12-16",
       "product": "Claris FileMaker Server",
-      "epss": 0.00315
+      "epss": 0.0081
     },
     {
       "cve": "CVE-2026-58073",
       "dateAdded": "2026-12-16",
       "product": "Veeam Service Provider Console",
-      "epss": 0.00317
+      "epss": 0.01531
     },
     {
       "cve": "CVE-2026-58072",
       "dateAdded": "2026-12-16",
       "product": "Veeam Service Provider Console",
-      "epss": 0.00474
+      "epss": 0.01285
     },
     {
       "cve": "CVE-2026-41225",
       "dateAdded": "2026-12-16",
       "product": "F5 BIG-IP",
-      "epss": 0.00367
+      "epss": 0.00788
     },
     {
       "cve": "CVE-2026-142383",
       "dateAdded": "2026-12-16",
       "product": "Fortinet FortiWeb",
-      "epss": 0.02469
+      "epss": 0.04795
+    },
+    {
+      "cve": "CVE-2026-131524",
+      "dateAdded": "2026-12-16",
+      "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
+      "epss": 0.09441
     },
     {
       "cve": "CVE-2026-120017",
       "dateAdded": "2026-12-16",
       "product": "SAP NetWeaver AS ABAP and ABAP Platform",
-      "epss": 0.0044
-    },
-    {
-      "cve": "CVE-2025-54249",
-      "dateAdded": "2026-12-16",
-      "product": "Adobe Experience Manager",
-      "epss": 0.02248
+      "epss": 0.00968
     },
     {
       "cve": "CVE-2025-46337",
       "dateAdded": "2026-12-16",
       "product": "ADOdb ADOdb",
-      "epss": 0.00771
+      "epss": 0.01365
     },
     {
       "cve": "CVE-2025-4576",
       "dateAdded": "2026-12-16",
       "product": "Liferay Portal and DXP",
-      "epss": 0.00648
-    },
-    {
-      "cve": "CVE-2025-4388",
-      "dateAdded": "2026-12-16",
-      "product": "Liferay Portal and DXP",
-      "epss": 0.03895
+      "epss": 0.03507
     },
     {
       "cve": "CVE-2024-38474",
       "dateAdded": "2026-12-16",
       "product": "Apache HTTP Server",
-      "epss": 0.02456
-    },
-    {
-      "cve": "CVE-2024-37152",
-      "dateAdded": "2026-12-16",
-      "product": "Argo Project Argo CD",
-      "epss": 0.02348
+      "epss": 0.04115
     },
     {
       "cve": "CVE-2024-3157",
       "dateAdded": "2026-12-16",
       "product": "Google Chromium",
-      "epss": 0.00857
+      "epss": 0.01638
     },
     {
       "cve": "CVE-2024-25608",
       "dateAdded": "2026-12-16",
       "product": "Liferay Portal and DXP",
-      "epss": 0.00968
-    },
-    {
-      "cve": "CVE-2023-45648",
-      "dateAdded": "2026-12-16",
-      "product": "Apache Tomcat",
-      "epss": 0.05883
+      "epss": 0.01961
     },
     {
       "cve": "CVE-2022-32793",
       "dateAdded": "2026-12-16",
       "product": "Apple Multiple Products",
-      "epss": 0.0119
+      "epss": 0.01897
     },
     {
       "cve": "CVE-2022-26771",
       "dateAdded": "2026-12-16",
       "product": "Apple Multiple Products",
-      "epss": 0.01104
+      "epss": 0.02339
     },
     {
       "cve": "CVE-2026-147577",
@@ -417,12 +397,6 @@
       "epss": 0.05105
     },
     {
-      "cve": "CVE-2026-131530",
-      "dateAdded": "2026-12-09",
-      "product": "Cisco Secure Email Gateway",
-      "epss": 0.09974
-    },
-    {
       "cve": "CVE-2026-80326",
       "dateAdded": "2026-12-04",
       "product": "Ping Identity PingIDM",
@@ -432,7 +406,7 @@
       "cve": "CVE-2026-87887",
       "dateAdded": "2026-12-03",
       "product": "Acronis Acronis Backup",
-      "epss": 0.04833
+      "epss": 0.04853
     },
     {
       "cve": "CVE-2026-125160",
