@@ -21,10 +21,12 @@
 | [CVE-2026-94127](https://nvd.nist.gov/vuln/detail/CVE-2026-94127) | 0.666 | 0.349 | 0.349 | 0.317 | 0.98→0.99 | jump_1d,jump_7d | KEV 2026-09-22 |
 | [CVE-2025-54249](https://nvd.nist.gov/vuln/detail/CVE-2025-54249) | 0.246 | 0.022 | 0.022 | 0.224 | 0.84→0.98 | jump_1d | KEV 2026-12-16 |
 
-## 3. KEV 近 7 天新增：29 筆
+## 3. KEV 近 7 天新增：31 筆
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
+| CVE-2026-151754 | 2026-12-17 | Barracuda Networks Email Security Gateway (ESG) |  | 0.011 |
+| CVE-2026-154269 | 2026-12-17 | Drupal Core |  | - |
 | CVE-2022-32793 | 2026-12-16 | Apple Multiple Products |  | 0.019 |
 | CVE-2022-26771 | 2026-12-16 | Apple Multiple Products |  | 0.023 |
 | CVE-2024-3157 | 2026-12-16 | Google Chromium |  | 0.016 |
@@ -55,10 +57,11 @@
 | CVE-2026-0342 | 2026-12-10 | Palo Alto Networks PAN-OS |  | 0.043 |
 | CVE-2026-105519 | 2026-12-10 | Microsoft Windows |  | 0.986 |
 
-## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：34 筆
+## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：35 筆
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
+| CVE-2026-151754 | 2026-12-17 | Barracuda Networks Email Security Gateway (ESG) | 0.011 |
 | CVE-2026-86934 | 2026-12-16 | Claris FileMaker Server | 0.008 |
 | CVE-2026-58073 | 2026-12-16 | Veeam Service Provider Console | 0.015 |
 | CVE-2026-58072 | 2026-12-16 | Veeam Service Provider Console | 0.013 |
