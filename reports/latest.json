@@ -1,30 +1,47 @@
 {
-  "date": "2026-12-17",
-  "baseline_1d": "2026-12-16",
+  "date": "2026-12-18",
+  "baseline_1d": "2026-12-17",
   "baseline_7d": "2026-12-15",
   "model_version": "v2026.06.15",
   "warnings": [
-    "2026-12-11 整批重算：397 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-11 為基準。",
     "2026-12-15 整批重算：361 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-15 為基準。"
   ],
   "kev_ok": true,
-  "kev_count": 1852,
+  "kev_count": 1853,
   "thresholds": {
     "jump_1d": 0.2,
     "jump_7d": 0.3,
     "new_cve_min": 0.1,
     "floor": 0.1
   },
-  "epss_jump_not_in_kev": [],
+  "epss_jump_not_in_kev": [
+    {
+      "cve": "CVE-2007-5925",
+      "epss": 0.39336,
+      "pct": 0.98672,
+      "epss_1d": 0.11351,
+      "epss_7d": 0.11351,
+      "pct_7d": 0.96165,
+      "d1": 0.27985,
+      "d7": 0.27985,
+      "reasons": [
+        "jump_1d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    }
+  ],
   "epss_jump_in_kev": [
     {
       "cve": "CVE-2026-123903",
       "epss": 0.85561,
-      "pct": 0.99727,
-      "epss_1d": 0.8524,
+      "pct": 0.99728,
+      "epss_1d": 0.85561,
       "epss_7d": 0.20709,
       "pct_7d": 0.97637,
-      "d1": 0.003209999999999935,
+      "d1": 0.0,
       "d7": 0.64852,
       "reasons": [
         "jump_7d"
@@ -37,14 +54,13 @@
     {
       "cve": "CVE-2026-132165",
       "epss": 0.77298,
-      "pct": 0.9957,
-      "epss_1d": 0.16849,
+      "pct": 0.99571,
+      "epss_1d": 0.77298,
       "epss_7d": 0.16849,
       "pct_7d": 0.97181,
-      "d1": 0.60449,
+      "d1": 0.0,
       "d7": 0.60449,
       "reasons": [
-        "jump_1d",
         "jump_7d"
       ],
       "in_kev": true,
@@ -53,13 +69,31 @@
       "product": "Drupal Core"
     },
     {
+      "cve": "CVE-2026-142383",
+      "epss": 0.58129,
+      "pct": 0.9913,
+      "epss_1d": 0.04795,
+      "epss_7d": 0.02469,
+      "pct_7d": 0.85255,
+      "d1": 0.5333399999999999,
+      "d7": 0.5566,
+      "reasons": [
+        "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-12-16",
+      "ransomware": false,
+      "product": "Fortinet FortiWeb"
+    },
+    {
       "cve": "CVE-2026-140097",
       "epss": 0.59478,
-      "pct": 0.9916,
-      "epss_1d": 0.56382,
+      "pct": 0.99162,
+      "epss_1d": 0.59478,
       "epss_7d": 0.04779,
       "pct_7d": 0.9229,
-      "d1": 0.030959999999999988,
+      "d1": 0.0,
       "d7": 0.54699,
       "reasons": [
         "jump_7d"
@@ -72,37 +106,19 @@
     {
       "cve": "CVE-2026-94127",
       "epss": 0.66638,
-      "pct": 0.99316,
-      "epss_1d": 0.34909,
+      "pct": 0.99317,
+      "epss_1d": 0.66638,
       "epss_7d": 0.34909,
       "pct_7d": 0.98499,
-      "d1": 0.31728999999999996,
+      "d1": 0.0,
       "d7": 0.31728999999999996,
       "reasons": [
-        "jump_1d",
         "jump_7d"
       ],
       "in_kev": true,
       "kev_added": "2026-09-22",
       "ransomware": false,
       "product": "F5 BIG-IP APM"
-    },
-    {
-      "cve": "CVE-2025-54249",
-      "epss": 0.24631,
-      "pct": 0.97979,
-      "epss_1d": 0.02248,
-      "epss_7d": 0.02248,
-      "pct_7d": 0.83738,
-      "d1": 0.22383,
-      "d7": 0.22383,
-      "reasons": [
-        "jump_1d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-12-16",
-      "ransomware": false,
-      "product": "Adobe Experience Manager"
     }
   ],
   "kev_new_7d": [
@@ -116,6 +132,12 @@
       "cve": "CVE-2026-154269",
       "dateAdded": "2026-12-17",
       "product": "Drupal Core",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "dateAdded": "2026-12-17",
+      "product": "Ping Identity PingAM",
       "ransomware": false
     },
     {
@@ -267,86 +289,62 @@
       "dateAdded": "2026-12-11",
       "product": "Vite Vite",
       "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-136858",
-      "dateAdded": "2026-12-10",
-      "product": "JetBrains TeamCity",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-147577",
-      "dateAdded": "2026-12-10",
-      "product": "Fortinet FortiAnalyzer and FortiManager",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-0342",
-      "dateAdded": "2026-12-10",
-      "product": "Palo Alto Networks PAN-OS",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-105519",
-      "dateAdded": "2026-12-10",
-      "product": "Microsoft Windows",
-      "ransomware": false
     }
   ],
   "kev_low_epss": [
     {
+      "cve": "CVE-2026-154269",
+      "dateAdded": "2026-12-17",
+      "product": "Drupal Core",
+      "epss": 0.00604
+    },
+    {
       "cve": "CVE-2026-151754",
       "dateAdded": "2026-12-17",
       "product": "Barracuda Networks Email Security Gateway (ESG)",
-      "epss": 0.01145
+      "epss": 0.02296
     },
     {
-      "cve": "CVE-2026-86934",
-      "dateAdded": "2026-12-16",
-      "product": "Claris FileMaker Server",
-      "epss": 0.0081
+      "cve": "CVE-2026-133146",
+      "dateAdded": "2026-12-17",
+      "product": "Ping Identity PingAM",
+      "epss": 0.0085
     },
     {
       "cve": "CVE-2026-58073",
       "dateAdded": "2026-12-16",
       "product": "Veeam Service Provider Console",
-      "epss": 0.01531
+      "epss": 0.0163
     },
     {
       "cve": "CVE-2026-58072",
       "dateAdded": "2026-12-16",
       "product": "Veeam Service Provider Console",
-      "epss": 0.01285
+      "epss": 0.01444
     },
     {
       "cve": "CVE-2026-41225",
       "dateAdded": "2026-12-16",
       "product": "F5 BIG-IP",
-      "epss": 0.00788
-    },
-    {
-      "cve": "CVE-2026-142383",
-      "dateAdded": "2026-12-16",
-      "product": "Fortinet FortiWeb",
-      "epss": 0.04795
+      "epss": 0.0086
     },
     {
       "cve": "CVE-2026-131524",
       "dateAdded": "2026-12-16",
       "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-      "epss": 0.09441
+      "epss": 0.09849
     },
     {
       "cve": "CVE-2026-120017",
       "dateAdded": "2026-12-16",
       "product": "SAP NetWeaver AS ABAP and ABAP Platform",
-      "epss": 0.00968
+      "epss": 0.0108
     },
     {
       "cve": "CVE-2025-46337",
       "dateAdded": "2026-12-16",
       "product": "ADOdb ADOdb",
-      "epss": 0.01365
+      "epss": 0.01602
     },
     {
       "cve": "CVE-2025-4576",
@@ -358,31 +356,31 @@
       "cve": "CVE-2024-38474",
       "dateAdded": "2026-12-16",
       "product": "Apache HTTP Server",
-      "epss": 0.04115
+      "epss": 0.04449
     },
     {
       "cve": "CVE-2024-3157",
       "dateAdded": "2026-12-16",
       "product": "Google Chromium",
-      "epss": 0.01638
+      "epss": 0.01849
     },
     {
       "cve": "CVE-2024-25608",
       "dateAdded": "2026-12-16",
       "product": "Liferay Portal and DXP",
-      "epss": 0.01961
+      "epss": 0.02058
     },
     {
       "cve": "CVE-2022-32793",
       "dateAdded": "2026-12-16",
       "product": "Apple Multiple Products",
-      "epss": 0.01897
+      "epss": 0.02247
     },
     {
       "cve": "CVE-2022-26771",
       "dateAdded": "2026-12-16",
       "product": "Apple Multiple Products",
-      "epss": 0.02339
+      "epss": 0.028
     },
     {
       "cve": "CVE-2026-147577",
@@ -418,7 +416,7 @@
       "cve": "CVE-2026-80326",
       "dateAdded": "2026-12-04",
       "product": "Ping Identity PingIDM",
-      "epss": 0.0253
+      "epss": 0.02003
     },
     {
       "cve": "CVE-2026-87887",
@@ -496,7 +494,7 @@
       "cve": "CVE-2025-42884",
       "dateAdded": "2026-11-20",
       "product": "SAP NetWeaver",
-      "epss": 0.01102
+      "epss": 0.01185
     },
     {
       "cve": "CVE-2024-10441",
