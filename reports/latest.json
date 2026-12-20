@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-19",
-  "baseline_1d": "2026-12-18",
+  "date": "2026-12-20",
+  "baseline_1d": "2026-12-19",
   "baseline_7d": "2026-12-15",
   "model_version": "v2026.06.15",
   "warnings": [
@@ -14,34 +14,16 @@
     "new_cve_min": 0.1,
     "floor": 0.1
   },
-  "epss_jump_not_in_kev": [
-    {
-      "cve": "CVE-2019-1003005",
-      "epss": 0.48922,
-      "pct": 0.98935,
-      "epss_1d": 0.19538,
-      "epss_7d": 0.19538,
-      "pct_7d": 0.97495,
-      "d1": 0.29384,
-      "d7": 0.29384,
-      "reasons": [
-        "jump_1d"
-      ],
-      "in_kev": false,
-      "kev_added": "",
-      "ransomware": false,
-      "product": ""
-    }
-  ],
+  "epss_jump_not_in_kev": [],
   "epss_jump_in_kev": [
     {
       "cve": "CVE-2026-142383",
       "epss": 0.75921,
       "pct": 0.99542,
-      "epss_1d": 0.58129,
+      "epss_1d": 0.75921,
       "epss_7d": 0.02469,
       "pct_7d": 0.85255,
-      "d1": 0.17792000000000008,
+      "d1": 0.0,
       "d7": 0.7345200000000001,
       "reasons": [
         "jump_7d"
@@ -88,7 +70,7 @@
     {
       "cve": "CVE-2026-140097",
       "epss": 0.59478,
-      "pct": 0.99162,
+      "pct": 0.99163,
       "epss_1d": 0.59478,
       "epss_7d": 0.04779,
       "pct_7d": 0.9229,
@@ -105,14 +87,13 @@
     {
       "cve": "CVE-2017-16651",
       "epss": 0.79515,
-      "pct": 0.99616,
-      "epss_1d": 0.39322,
+      "pct": 0.99617,
+      "epss_1d": 0.79515,
       "epss_7d": 0.39322,
       "pct_7d": 0.98665,
-      "d1": 0.40193,
+      "d1": 0.0,
       "d7": 0.40193,
       "reasons": [
-        "jump_1d",
         "jump_7d"
       ],
       "in_kev": true,
@@ -427,7 +408,7 @@
       "cve": "CVE-2026-154269",
       "dateAdded": "2026-12-17",
       "product": "Drupal Core",
-      "epss": 0.01575
+      "epss": 0.01687
     },
     {
       "cve": "CVE-2026-151754",
@@ -439,7 +420,7 @@
       "cve": "CVE-2026-133146",
       "dateAdded": "2026-12-17",
       "product": "Ping Identity PingAM",
-      "epss": 0.02388
+      "epss": 0.02714
     },
     {
       "cve": "CVE-2026-58073",
@@ -613,7 +594,7 @@
       "cve": "CVE-2025-42884",
       "dateAdded": "2026-11-20",
       "product": "SAP NetWeaver",
-      "epss": 0.01185
+      "epss": 0.01243
     }
   ]
 }
