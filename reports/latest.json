@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-20",
-  "baseline_1d": "2026-12-19",
+  "date": "2026-12-21",
+  "baseline_1d": "2026-12-20",
   "baseline_7d": "2026-12-15",
   "model_version": "v2026.06.15",
   "warnings": [
@@ -14,7 +14,26 @@
     "new_cve_min": 0.1,
     "floor": 0.1
   },
-  "epss_jump_not_in_kev": [],
+  "epss_jump_not_in_kev": [
+    {
+      "cve": "CVE-2026-123007",
+      "epss": 0.9065,
+      "pct": 0.99807,
+      "epss_1d": 0.4884,
+      "epss_7d": 0.4884,
+      "pct_7d": 0.98926,
+      "d1": 0.41809999999999997,
+      "d7": 0.41809999999999997,
+      "reasons": [
+        "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    }
+  ],
   "epss_jump_in_kev": [
     {
       "cve": "CVE-2026-142383",
@@ -35,13 +54,13 @@
     },
     {
       "cve": "CVE-2026-123903",
-      "epss": 0.85561,
-      "pct": 0.99728,
+      "epss": 0.86046,
+      "pct": 0.99735,
       "epss_1d": 0.85561,
       "epss_7d": 0.20709,
       "pct_7d": 0.97637,
-      "d1": 0.0,
-      "d7": 0.64852,
+      "d1": 0.004850000000000021,
+      "d7": 0.65337,
       "reasons": [
         "jump_7d"
       ],
@@ -70,7 +89,7 @@
     {
       "cve": "CVE-2026-140097",
       "epss": 0.59478,
-      "pct": 0.99163,
+      "pct": 0.99164,
       "epss_1d": 0.59478,
       "epss_7d": 0.04779,
       "pct_7d": 0.9229,
@@ -104,7 +123,7 @@
     {
       "cve": "CVE-2026-94127",
       "epss": 0.66638,
-      "pct": 0.99318,
+      "pct": 0.99319,
       "epss_1d": 0.66638,
       "epss_7d": 0.34909,
       "pct_7d": 0.98499,
@@ -348,19 +367,19 @@
       "cve": "CVE-2026-155117",
       "dateAdded": "2026-12-18",
       "product": "Mitel MiCollab",
-      "epss": 0.00601
+      "epss": 0.00642
     },
     {
       "cve": "CVE-2026-155112",
       "dateAdded": "2026-12-18",
       "product": "Mitel MiCollab",
-      "epss": 0.03215
+      "epss": 0.03292
     },
     {
       "cve": "CVE-2026-155111",
       "dateAdded": "2026-12-18",
       "product": "Mitel MiCollab",
-      "epss": 0.01642
+      "epss": 0.01771
     },
     {
       "cve": "CVE-2026-152079",
@@ -372,13 +391,13 @@
       "cve": "CVE-2026-152070",
       "dateAdded": "2026-12-18",
       "product": "Acronis Acronis Backup",
-      "epss": 0.00801
+      "epss": 0.01124
     },
     {
       "cve": "CVE-2026-146888",
       "dateAdded": "2026-12-18",
       "product": "Mitel MiCollab",
-      "epss": 0.03068
+      "epss": 0.0408
     },
     {
       "cve": "CVE-2026-146879",
@@ -583,18 +602,6 @@
       "dateAdded": "2026-11-23",
       "product": "N-able MailAssure",
       "epss": 0.0186
-    },
-    {
-      "cve": "CVE-2026-76466",
-      "dateAdded": "2026-11-20",
-      "product": "Cisco Expressway Series",
-      "epss": 0.02697
-    },
-    {
-      "cve": "CVE-2025-42884",
-      "dateAdded": "2026-11-20",
-      "product": "SAP NetWeaver",
-      "epss": 0.01243
     }
   ]
 }

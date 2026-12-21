@@ -1,21 +1,23 @@
-# EPSS 漲幅日報 2026-12-20
+# EPSS 漲幅日報 2026-12-21
 
-- 比較基準：1 日 = 2026-12-19，7 日 = 2026-12-15
+- 比較基準：1 日 = 2026-12-20，7 日 = 2026-12-15
 - 模型版本：v2026.06.15
 - 門檻：1d ≥ 0.2、7d ≥ 0.3、新 CVE ≥ 0.1，且分數 ≥ 0.1
 
 > ⚠ 2026-12-15 整批重算：361 個 CVE 單日變動 ≥ 0.1（版本號未變）。跨越這天的漲幅改以 2026-12-15 為基準。
 
-## 1. 漲幅大、尚未進 KEV（預警空窗）：0 筆
+## 1. 漲幅大、尚未進 KEV（預警空窗）：1 筆
 
-（無）
+| CVE | EPSS | 1日前 | 7日前 | Δ7d | 百分位(7日前→今) | 觸發 | KEV/勒索 |
+|---|---|---|---|---|---|---|---|
+| [CVE-2026-123007](https://nvd.nist.gov/vuln/detail/CVE-2026-123007) | 0.906 | 0.488 | 0.488 | 0.418 | 0.99→1.00 | jump_1d,jump_7d |  |
 
 ## 2. 漲幅大、已在 KEV：6 筆
 
 | CVE | EPSS | 1日前 | 7日前 | Δ7d | 百分位(7日前→今) | 觸發 | KEV/勒索 |
 |---|---|---|---|---|---|---|---|
 | [CVE-2026-142383](https://nvd.nist.gov/vuln/detail/CVE-2026-142383) | 0.759 | 0.759 | 0.025 | 0.735 | 0.85→1.00 | jump_7d | KEV 2026-12-16 |
-| [CVE-2026-123903](https://nvd.nist.gov/vuln/detail/CVE-2026-123903) | 0.856 | 0.856 | 0.207 | 0.649 | 0.98→1.00 | jump_7d | KEV 2026-12-15 |
+| [CVE-2026-123903](https://nvd.nist.gov/vuln/detail/CVE-2026-123903) | 0.860 | 0.856 | 0.207 | 0.653 | 0.98→1.00 | jump_7d | KEV 2026-12-15 |
 | [CVE-2026-132165](https://nvd.nist.gov/vuln/detail/CVE-2026-132165) | 0.773 | 0.773 | 0.168 | 0.604 | 0.97→1.00 | jump_7d | KEV 2026-11-24 |
 | [CVE-2026-140097](https://nvd.nist.gov/vuln/detail/CVE-2026-140097) | 0.595 | 0.595 | 0.048 | 0.547 | 0.92→0.99 | jump_7d | KEV 2026-12-11 |
 | [CVE-2017-16651](https://nvd.nist.gov/vuln/detail/CVE-2017-16651) | 0.795 | 0.795 | 0.393 | 0.402 | 0.99→1.00 | jump_7d | KEV 2021-11-03 |
@@ -25,16 +27,16 @@
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
-| CVE-2026-152070 | 2026-12-18 | Acronis Acronis Backup |  | 0.008 |
+| CVE-2026-152070 | 2026-12-18 | Acronis Acronis Backup |  | 0.011 |
 | CVE-2026-152079 | 2026-12-18 | Acronis Acronis Backup |  | 0.035 |
-| CVE-2026-146888 | 2026-12-18 | Mitel MiCollab |  | 0.031 |
+| CVE-2026-146888 | 2026-12-18 | Mitel MiCollab |  | 0.041 |
 | CVE-2026-146879 | 2026-12-18 | Mitel MiCollab |  | 0.016 |
 | CVE-2026-146868 | 2026-12-18 | Mitel MiCollab and MiVoice |  | 0.021 |
 | CVE-2026-146859 | 2026-12-18 | Mitel MiCollab |  | 0.034 |
 | CVE-2026-146857 | 2026-12-18 | Mitel MiCollab |  | 0.016 |
 | CVE-2026-155117 | 2026-12-18 | Mitel MiCollab |  | 0.006 |
-| CVE-2026-155111 | 2026-12-18 | Mitel MiCollab |  | 0.016 |
-| CVE-2026-155112 | 2026-12-18 | Mitel MiCollab |  | 0.032 |
+| CVE-2026-155111 | 2026-12-18 | Mitel MiCollab |  | 0.018 |
+| CVE-2026-155112 | 2026-12-18 | Mitel MiCollab |  | 0.033 |
 | CVE-2026-151754 | 2026-12-17 | Barracuda Networks Email Security Gateway (ESG) |  | 0.028 |
 | CVE-2026-154269 | 2026-12-17 | Drupal Core |  | 0.017 |
 | CVE-2026-133146 | 2026-12-17 | Ping Identity PingAM |  | 0.027 |
@@ -60,19 +62,19 @@
 | CVE-2026-142383 | 2026-12-16 | Fortinet FortiWeb |  | 0.759 |
 | CVE-2026-131524 | 2026-12-16 | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software |  | 0.098 |
 | CVE-2026-145705 | 2026-12-16 | Microsoft Windows |  | 0.808 |
-| CVE-2026-142119 | 2026-12-15 | ONLYOFFICE Workspace |  | 0.324 |
-| CVE-2026-123903 | 2026-12-15 | Broadcom VMware vCenter Server |  | 0.856 |
+| CVE-2026-142119 | 2026-12-15 | ONLYOFFICE Workspace |  | 0.341 |
+| CVE-2026-123903 | 2026-12-15 | Broadcom VMware vCenter Server |  | 0.860 |
 
-## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：42 筆
+## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：40 筆
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
 | CVE-2026-155117 | 2026-12-18 | Mitel MiCollab | 0.006 |
-| CVE-2026-155112 | 2026-12-18 | Mitel MiCollab | 0.032 |
-| CVE-2026-155111 | 2026-12-18 | Mitel MiCollab | 0.016 |
+| CVE-2026-155112 | 2026-12-18 | Mitel MiCollab | 0.033 |
+| CVE-2026-155111 | 2026-12-18 | Mitel MiCollab | 0.018 |
 | CVE-2026-152079 | 2026-12-18 | Acronis Acronis Backup | 0.035 |
-| CVE-2026-152070 | 2026-12-18 | Acronis Acronis Backup | 0.008 |
-| CVE-2026-146888 | 2026-12-18 | Mitel MiCollab | 0.031 |
+| CVE-2026-152070 | 2026-12-18 | Acronis Acronis Backup | 0.011 |
+| CVE-2026-146888 | 2026-12-18 | Mitel MiCollab | 0.041 |
 | CVE-2026-146879 | 2026-12-18 | Mitel MiCollab | 0.016 |
 | CVE-2026-146868 | 2026-12-18 | Mitel MiCollab and MiVoice | 0.021 |
 | CVE-2026-146859 | 2026-12-18 | Mitel MiCollab | 0.034 |
@@ -107,5 +109,3 @@
 | CVE-2026-132224 | 2026-11-24 | Optimizely Web Experimentation | 0.011 |
 | CVE-2026-131914 | 2026-11-24 | Idunno AntiCsrf | 0.042 |
 | CVE-2026-134624 | 2026-11-23 | N-able MailAssure | 0.019 |
-| CVE-2026-76466 | 2026-11-20 | Cisco Expressway Series | 0.027 |
-| CVE-2025-42884 | 2026-11-20 | SAP NetWeaver | 0.012 |
