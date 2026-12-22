@@ -26,10 +26,12 @@
 | [CVE-2026-120705](https://nvd.nist.gov/vuln/detail/CVE-2026-120705) | 0.718 | 0.397 | 0.402 | 0.316 | 0.99→0.99 | jump_1d,jump_7d | KEV 2026-11-27 |
 | [CVE-2019-1003029](https://nvd.nist.gov/vuln/detail/CVE-2019-1003029) | 0.967 | 0.744 | 0.744 | 0.223 | 1.00→1.00 | jump_1d | KEV 2022-04-25 |
 
-## 3. KEV 近 7 天新增：37 筆
+## 3. KEV 近 7 天新增：39 筆
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
+| CVE-2026-138442 | 2026-12-22 | ServiceNow ServiceNow AI Platform |  | 0.016 |
+| CVE-2026-145459 | 2026-12-22 | Apple iOS and iPadOS |  | 0.004 |
 | CVE-2026-152070 | 2026-12-18 | Acronis Acronis Backup |  | 0.010 |
 | CVE-2026-152079 | 2026-12-18 | Acronis Acronis Backup |  | 0.035 |
 | CVE-2026-146888 | 2026-12-18 | Mitel MiCollab |  | 0.038 |
@@ -68,10 +70,12 @@
 | CVE-2026-142119 | 2026-12-15 | ONLYOFFICE Workspace |  | 0.341 |
 | CVE-2026-123903 | 2026-12-15 | Broadcom VMware vCenter Server |  | 0.860 |
 
-## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：40 筆
+## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：42 筆
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
+| CVE-2026-145459 | 2026-12-22 | Apple iOS and iPadOS | 0.004 |
+| CVE-2026-138442 | 2026-12-22 | ServiceNow ServiceNow AI Platform | 0.016 |
 | CVE-2026-155117 | 2026-12-18 | Mitel MiCollab | 0.006 |
 | CVE-2026-155112 | 2026-12-18 | Mitel MiCollab | 0.031 |
 | CVE-2026-155111 | 2026-12-18 | Mitel MiCollab | 0.017 |
