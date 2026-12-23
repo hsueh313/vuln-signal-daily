@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-22",
-  "baseline_1d": "2026-12-21",
-  "baseline_7d": "2026-12-15",
+  "date": "2026-12-23",
+  "baseline_1d": "2026-12-22",
+  "baseline_7d": "2026-12-16",
   "model_version": "v2026.06.15",
   "warnings": [],
   "kev_ok": true,
@@ -16,15 +16,14 @@
     {
       "cve": "CVE-2026-127507",
       "epss": 0.50645,
-      "pct": 0.98973,
-      "epss_1d": 0.07308,
-      "epss_7d": null,
-      "pct_7d": null,
-      "d1": 0.4333699999999999,
-      "d7": null,
+      "pct": 0.98976,
+      "epss_1d": 0.50645,
+      "epss_7d": 0.00923,
+      "pct_7d": 0.62031,
+      "d1": 0.0,
+      "d7": 0.49721999999999994,
       "reasons": [
-        "jump_1d",
-        "new_cve_high"
+        "jump_7d"
       ],
       "in_kev": false,
       "kev_added": "",
@@ -34,10 +33,10 @@
     {
       "cve": "CVE-2026-123007",
       "epss": 0.9065,
-      "pct": 0.99807,
+      "pct": 0.99808,
       "epss_1d": 0.9065,
       "epss_7d": 0.4884,
-      "pct_7d": 0.98926,
+      "pct_7d": 0.98928,
       "d1": 0.0,
       "d7": 0.41809999999999997,
       "reasons": [
@@ -49,14 +48,14 @@
       "product": ""
     },
     {
-      "cve": "CVE-2003-0544",
-      "epss": 0.27365,
-      "pct": 0.98156,
-      "epss_1d": 0.06922,
-      "epss_7d": 0.06922,
-      "pct_7d": 0.94352,
-      "d1": 0.20443,
-      "d7": 0.20443,
+      "cve": "CVE-2026-18963",
+      "epss": 0.34202,
+      "pct": 0.98488,
+      "epss_1d": 0.08092,
+      "epss_7d": 0.08092,
+      "pct_7d": 0.95046,
+      "d1": 0.2611,
+      "d7": 0.2611,
       "reasons": [
         "jump_1d"
       ],
@@ -68,11 +67,11 @@
     {
       "cve": "CVE-2026-143945",
       "epss": 0.17675,
-      "pct": 0.97308,
-      "epss_1d": 0.0479,
+      "pct": 0.97316,
+      "epss_1d": 0.17675,
       "epss_7d": null,
       "pct_7d": null,
-      "d1": 0.12885,
+      "d1": 0.0,
       "d7": null,
       "reasons": [
         "new_cve_high"
@@ -87,10 +86,10 @@
     {
       "cve": "CVE-2026-142383",
       "epss": 0.75921,
-      "pct": 0.99543,
+      "pct": 0.99544,
       "epss_1d": 0.75921,
       "epss_7d": 0.02469,
-      "pct_7d": 0.85255,
+      "pct_7d": 0.85287,
       "d1": 0.0,
       "d7": 0.7345200000000001,
       "reasons": [
@@ -102,29 +101,12 @@
       "product": "Fortinet FortiWeb"
     },
     {
-      "cve": "CVE-2026-123903",
-      "epss": 0.86046,
-      "pct": 0.99736,
-      "epss_1d": 0.86046,
-      "epss_7d": 0.20709,
-      "pct_7d": 0.97637,
-      "d1": 0.0,
-      "d7": 0.65337,
-      "reasons": [
-        "jump_7d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-12-15",
-      "ransomware": false,
-      "product": "Broadcom VMware vCenter Server"
-    },
-    {
       "cve": "CVE-2026-132165",
       "epss": 0.77298,
-      "pct": 0.99572,
+      "pct": 0.99573,
       "epss_1d": 0.77298,
       "epss_7d": 0.16849,
-      "pct_7d": 0.97181,
+      "pct_7d": 0.97186,
       "d1": 0.0,
       "d7": 0.60449,
       "reasons": [
@@ -136,29 +118,12 @@
       "product": "Drupal Core"
     },
     {
-      "cve": "CVE-2026-140097",
-      "epss": 0.59478,
-      "pct": 0.99164,
-      "epss_1d": 0.59478,
-      "epss_7d": 0.04779,
-      "pct_7d": 0.9229,
-      "d1": 0.0,
-      "d7": 0.54699,
-      "reasons": [
-        "jump_7d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-12-11",
-      "ransomware": false,
-      "product": "Vite Vite"
-    },
-    {
       "cve": "CVE-2017-16651",
       "epss": 0.79515,
-      "pct": 0.99617,
+      "pct": 0.99619,
       "epss_1d": 0.79515,
       "epss_7d": 0.39322,
-      "pct_7d": 0.98665,
+      "pct_7d": 0.98667,
       "d1": 0.0,
       "d7": 0.40193,
       "reasons": [
@@ -170,12 +135,29 @@
       "product": "Roundcube Roundcube Webmail"
     },
     {
+      "cve": "CVE-2026-120705",
+      "epss": 0.71814,
+      "pct": 0.99449,
+      "epss_1d": 0.71814,
+      "epss_7d": 0.39686,
+      "pct_7d": 0.98681,
+      "d1": 0.0,
+      "d7": 0.32128,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-11-27",
+      "ransomware": false,
+      "product": "OSGeo GeoServer"
+    },
+    {
       "cve": "CVE-2026-94127",
       "epss": 0.66638,
-      "pct": 0.99319,
+      "pct": 0.99322,
       "epss_1d": 0.66638,
       "epss_7d": 0.34909,
-      "pct_7d": 0.98499,
+      "pct_7d": 0.98501,
       "d1": 0.0,
       "d7": 0.31728999999999996,
       "reasons": [
@@ -185,41 +167,6 @@
       "kev_added": "2026-09-22",
       "ransomware": false,
       "product": "F5 BIG-IP APM"
-    },
-    {
-      "cve": "CVE-2026-120705",
-      "epss": 0.71814,
-      "pct": 0.99447,
-      "epss_1d": 0.39686,
-      "epss_7d": 0.40193,
-      "pct_7d": 0.98695,
-      "d1": 0.32128,
-      "d7": 0.31621,
-      "reasons": [
-        "jump_1d",
-        "jump_7d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-11-27",
-      "ransomware": false,
-      "product": "OSGeo GeoServer"
-    },
-    {
-      "cve": "CVE-2019-1003029",
-      "epss": 0.96727,
-      "pct": 0.99885,
-      "epss_1d": 0.7444,
-      "epss_7d": 0.7444,
-      "pct_7d": 0.99507,
-      "d1": 0.22287,
-      "d7": 0.22287,
-      "reasons": [
-        "jump_1d"
-      ],
-      "in_kev": true,
-      "kev_added": "2022-04-25",
-      "ransomware": false,
-      "product": "Jenkins Script Security Plugin"
     }
   ],
   "kev_new_7d": [
@@ -444,18 +391,6 @@
       "dateAdded": "2026-12-16",
       "product": "Microsoft Windows",
       "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-142119",
-      "dateAdded": "2026-12-15",
-      "product": "ONLYOFFICE Workspace",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-123903",
-      "dateAdded": "2026-12-15",
-      "product": "Broadcom VMware vCenter Server",
-      "ransomware": false
     }
   ],
   "kev_low_epss": [
@@ -463,13 +398,13 @@
       "cve": "CVE-2026-145459",
       "dateAdded": "2026-12-22",
       "product": "Apple iOS and iPadOS",
-      "epss": 0.00355
+      "epss": 0.00574
     },
     {
       "cve": "CVE-2026-138442",
       "dateAdded": "2026-12-22",
       "product": "ServiceNow ServiceNow AI Platform",
-      "epss": 0.01582
+      "epss": 0.02836
     },
     {
       "cve": "CVE-2026-155117",

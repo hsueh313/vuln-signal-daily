@@ -1,6 +1,6 @@
-# EPSS 漲幅日報 2026-12-22
+# EPSS 漲幅日報 2026-12-23
 
-- 比較基準：1 日 = 2026-12-21，7 日 = 2026-12-15
+- 比較基準：1 日 = 2026-12-22，7 日 = 2026-12-16
 - 模型版本：v2026.06.15
 - 門檻：1d ≥ 0.2、7d ≥ 0.3、新 CVE ≥ 0.1，且分數 ≥ 0.1
 
@@ -8,30 +8,27 @@
 
 | CVE | EPSS | 1日前 | 7日前 | Δ7d | 百分位(7日前→今) | 觸發 | KEV/勒索 |
 |---|---|---|---|---|---|---|---|
-| [CVE-2026-127507](https://nvd.nist.gov/vuln/detail/CVE-2026-127507) | 0.506 | 0.073 | - | - | -→0.99 | jump_1d,new_cve_high |  |
+| [CVE-2026-127507](https://nvd.nist.gov/vuln/detail/CVE-2026-127507) | 0.506 | 0.506 | 0.009 | 0.497 | 0.62→0.99 | jump_7d |  |
 | [CVE-2026-123007](https://nvd.nist.gov/vuln/detail/CVE-2026-123007) | 0.906 | 0.906 | 0.488 | 0.418 | 0.99→1.00 | jump_7d |  |
-| [CVE-2003-0544](https://nvd.nist.gov/vuln/detail/CVE-2003-0544) | 0.274 | 0.069 | 0.069 | 0.204 | 0.94→0.98 | jump_1d |  |
-| [CVE-2026-143945](https://nvd.nist.gov/vuln/detail/CVE-2026-143945) | 0.177 | 0.048 | - | - | -→0.97 | new_cve_high |  |
+| [CVE-2026-18963](https://nvd.nist.gov/vuln/detail/CVE-2026-18963) | 0.342 | 0.081 | 0.081 | 0.261 | 0.95→0.98 | jump_1d |  |
+| [CVE-2026-143945](https://nvd.nist.gov/vuln/detail/CVE-2026-143945) | 0.177 | 0.177 | - | - | -→0.97 | new_cve_high |  |
 
-## 2. 漲幅大、已在 KEV：8 筆
+## 2. 漲幅大、已在 KEV：5 筆
 
 | CVE | EPSS | 1日前 | 7日前 | Δ7d | 百分位(7日前→今) | 觸發 | KEV/勒索 |
 |---|---|---|---|---|---|---|---|
 | [CVE-2026-142383](https://nvd.nist.gov/vuln/detail/CVE-2026-142383) | 0.759 | 0.759 | 0.025 | 0.735 | 0.85→1.00 | jump_7d | KEV 2026-12-16 |
-| [CVE-2026-123903](https://nvd.nist.gov/vuln/detail/CVE-2026-123903) | 0.860 | 0.860 | 0.207 | 0.653 | 0.98→1.00 | jump_7d | KEV 2026-12-15 |
 | [CVE-2026-132165](https://nvd.nist.gov/vuln/detail/CVE-2026-132165) | 0.773 | 0.773 | 0.168 | 0.604 | 0.97→1.00 | jump_7d | KEV 2026-11-24 |
-| [CVE-2026-140097](https://nvd.nist.gov/vuln/detail/CVE-2026-140097) | 0.595 | 0.595 | 0.048 | 0.547 | 0.92→0.99 | jump_7d | KEV 2026-12-11 |
 | [CVE-2017-16651](https://nvd.nist.gov/vuln/detail/CVE-2017-16651) | 0.795 | 0.795 | 0.393 | 0.402 | 0.99→1.00 | jump_7d | KEV 2021-11-03 |
-| [CVE-2026-94127](https://nvd.nist.gov/vuln/detail/CVE-2026-94127) | 0.666 | 0.666 | 0.349 | 0.317 | 0.98→0.99 | jump_7d | KEV 2026-09-22 |
-| [CVE-2026-120705](https://nvd.nist.gov/vuln/detail/CVE-2026-120705) | 0.718 | 0.397 | 0.402 | 0.316 | 0.99→0.99 | jump_1d,jump_7d | KEV 2026-11-27 |
-| [CVE-2019-1003029](https://nvd.nist.gov/vuln/detail/CVE-2019-1003029) | 0.967 | 0.744 | 0.744 | 0.223 | 1.00→1.00 | jump_1d | KEV 2022-04-25 |
+| [CVE-2026-120705](https://nvd.nist.gov/vuln/detail/CVE-2026-120705) | 0.718 | 0.718 | 0.397 | 0.321 | 0.99→0.99 | jump_7d | KEV 2026-11-27 |
+| [CVE-2026-94127](https://nvd.nist.gov/vuln/detail/CVE-2026-94127) | 0.666 | 0.666 | 0.349 | 0.317 | 0.99→0.99 | jump_7d | KEV 2026-09-22 |
 
-## 3. KEV 近 7 天新增：39 筆
+## 3. KEV 近 7 天新增：37 筆
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
-| CVE-2026-138442 | 2026-12-22 | ServiceNow ServiceNow AI Platform |  | 0.016 |
-| CVE-2026-145459 | 2026-12-22 | Apple iOS and iPadOS |  | 0.004 |
+| CVE-2026-138442 | 2026-12-22 | ServiceNow ServiceNow AI Platform |  | 0.028 |
+| CVE-2026-145459 | 2026-12-22 | Apple iOS and iPadOS |  | 0.006 |
 | CVE-2026-152070 | 2026-12-18 | Acronis Acronis Backup |  | 0.010 |
 | CVE-2026-152079 | 2026-12-18 | Acronis Acronis Backup |  | 0.035 |
 | CVE-2026-146888 | 2026-12-18 | Mitel MiCollab |  | 0.038 |
@@ -67,15 +64,13 @@
 | CVE-2026-142383 | 2026-12-16 | Fortinet FortiWeb |  | 0.759 |
 | CVE-2026-131524 | 2026-12-16 | Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software |  | 0.098 |
 | CVE-2026-145705 | 2026-12-16 | Microsoft Windows |  | 0.808 |
-| CVE-2026-142119 | 2026-12-15 | ONLYOFFICE Workspace |  | 0.341 |
-| CVE-2026-123903 | 2026-12-15 | Broadcom VMware vCenter Server |  | 0.860 |
 
 ## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：42 筆
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
-| CVE-2026-145459 | 2026-12-22 | Apple iOS and iPadOS | 0.004 |
-| CVE-2026-138442 | 2026-12-22 | ServiceNow ServiceNow AI Platform | 0.016 |
+| CVE-2026-145459 | 2026-12-22 | Apple iOS and iPadOS | 0.006 |
+| CVE-2026-138442 | 2026-12-22 | ServiceNow ServiceNow AI Platform | 0.028 |
 | CVE-2026-155117 | 2026-12-18 | Mitel MiCollab | 0.006 |
 | CVE-2026-155112 | 2026-12-18 | Mitel MiCollab | 0.031 |
 | CVE-2026-155111 | 2026-12-18 | Mitel MiCollab | 0.017 |
