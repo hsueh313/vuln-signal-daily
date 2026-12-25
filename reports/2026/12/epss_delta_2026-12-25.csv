@@ -1,0 +1,6 @@
+cve,epss,epss_1d,epss_7d,delta_1d,delta_7d,pct,pct_7d,reasons,in_kev,kev_added,ransomware,kev_product
+CVE-2026-127507,0.50645,0.50645,0.06483,0.0,0.44161999999999996,0.98977,0.94064,jump_7d,False,,False,
+CVE-2026-123007,0.9065,0.9065,0.4884,0.0,0.41809999999999997,0.99808,0.98932,jump_7d,False,,False,
+CVE-2026-125615,0.8246,0.74634,0.26413,0.07826,0.56047,0.99676,0.98095,jump_7d,True,2026-12-23,False,Six Apart Movable Type
+CVE-2017-16651,0.79515,0.79515,0.39322,0.0,0.40193,0.99619,0.98671,jump_7d,True,2021-11-03,False,Roundcube Roundcube Webmail
+CVE-2026-120705,0.71814,0.71814,0.39686,0.0,0.32128,0.9945,0.98686,jump_7d,True,2026-11-27,False,OSGeo GeoServer

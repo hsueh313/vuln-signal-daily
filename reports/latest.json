@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-24",
-  "baseline_1d": "2026-12-23",
-  "baseline_7d": "2026-12-17",
+  "date": "2026-12-25",
+  "baseline_1d": "2026-12-24",
+  "baseline_7d": "2026-12-18",
   "model_version": "v2026.06.15",
   "warnings": [],
   "kev_ok": true,
@@ -18,10 +18,10 @@
       "epss": 0.50645,
       "pct": 0.98977,
       "epss_1d": 0.50645,
-      "epss_7d": 0.01502,
-      "pct_7d": 0.75636,
+      "epss_7d": 0.06483,
+      "pct_7d": 0.94064,
       "d1": 0.0,
-      "d7": 0.49143,
+      "d7": 0.44161999999999996,
       "reasons": [
         "jump_7d"
       ],
@@ -36,7 +36,7 @@
       "pct": 0.99808,
       "epss_1d": 0.9065,
       "epss_7d": 0.4884,
-      "pct_7d": 0.9893,
+      "pct_7d": 0.98932,
       "d1": 0.0,
       "d7": 0.41809999999999997,
       "reasons": [
@@ -46,54 +46,19 @@
       "kev_added": "",
       "ransomware": false,
       "product": ""
-    },
-    {
-      "cve": "CVE-2026-143945",
-      "epss": 0.17675,
-      "pct": 0.97319,
-      "epss_1d": 0.17675,
-      "epss_7d": null,
-      "pct_7d": null,
-      "d1": 0.0,
-      "d7": null,
-      "reasons": [
-        "new_cve_high"
-      ],
-      "in_kev": false,
-      "kev_added": "",
-      "ransomware": false,
-      "product": ""
     }
   ],
   "epss_jump_in_kev": [
     {
-      "cve": "CVE-2026-142383",
-      "epss": 0.71915,
-      "pct": 0.99451,
-      "epss_1d": 0.75921,
-      "epss_7d": 0.04795,
-      "pct_7d": 0.92347,
-      "d1": -0.040060000000000096,
-      "d7": 0.6711999999999999,
-      "reasons": [
-        "jump_7d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-12-16",
-      "ransomware": false,
-      "product": "Fortinet FortiWeb"
-    },
-    {
       "cve": "CVE-2026-125615",
-      "epss": 0.74634,
-      "pct": 0.99518,
-      "epss_1d": 0.26413,
+      "epss": 0.8246,
+      "pct": 0.99676,
+      "epss_1d": 0.74634,
       "epss_7d": 0.26413,
-      "pct_7d": 0.98092,
-      "d1": 0.48221,
-      "d7": 0.48221,
+      "pct_7d": 0.98095,
+      "d1": 0.07826,
+      "d7": 0.56047,
       "reasons": [
-        "jump_1d",
         "jump_7d"
       ],
       "in_kev": true,
@@ -107,7 +72,7 @@
       "pct": 0.99619,
       "epss_1d": 0.79515,
       "epss_7d": 0.39322,
-      "pct_7d": 0.98669,
+      "pct_7d": 0.98671,
       "d1": 0.0,
       "d7": 0.40193,
       "reasons": [
@@ -124,7 +89,7 @@
       "pct": 0.9945,
       "epss_1d": 0.71814,
       "epss_7d": 0.39686,
-      "pct_7d": 0.98684,
+      "pct_7d": 0.98686,
       "d1": 0.0,
       "d7": 0.32128,
       "reasons": [
@@ -134,23 +99,6 @@
       "kev_added": "2026-11-27",
       "ransomware": false,
       "product": "OSGeo GeoServer"
-    },
-    {
-      "cve": "CVE-2026-154269",
-      "epss": 0.11303,
-      "pct": 0.9621,
-      "epss_1d": 0.01687,
-      "epss_7d": null,
-      "pct_7d": null,
-      "d1": 0.09616000000000001,
-      "d7": null,
-      "reasons": [
-        "new_cve_high"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-12-17",
-      "ransomware": false,
-      "product": "Drupal Core"
     }
   ],
   "kev_new_7d": [
@@ -249,24 +197,6 @@
       "dateAdded": "2026-12-18",
       "product": "Mitel MiCollab",
       "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-151754",
-      "dateAdded": "2026-12-17",
-      "product": "Barracuda Networks Email Security Gateway (ESG)",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-154269",
-      "dateAdded": "2026-12-17",
-      "product": "Drupal Core",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-133146",
-      "dateAdded": "2026-12-17",
-      "product": "Ping Identity PingAM",
-      "ransomware": false
     }
   ],
   "kev_low_epss": [
@@ -274,31 +204,31 @@
       "cve": "CVE-2026-156442",
       "dateAdded": "2026-12-23",
       "product": "Quantum CatDV",
-      "epss": 0.00868
+      "epss": 0.01143
     },
     {
       "cve": "CVE-2026-156441",
       "dateAdded": "2026-12-23",
       "product": "Quantum CatDV",
-      "epss": 0.01404
+      "epss": 0.01624
     },
     {
       "cve": "CVE-2026-144980",
       "dateAdded": "2026-12-23",
       "product": "Six Apart Movable Type",
-      "epss": 0.01172
+      "epss": 0.01298
     },
     {
       "cve": "CVE-2026-145459",
       "dateAdded": "2026-12-22",
       "product": "Apple iOS and iPadOS",
-      "epss": 0.00574
+      "epss": 0.01835
     },
     {
       "cve": "CVE-2026-138442",
       "dateAdded": "2026-12-22",
       "product": "ServiceNow ServiceNow AI Platform",
-      "epss": 0.02836
+      "epss": 0.03128
     },
     {
       "cve": "CVE-2026-155117",
@@ -364,7 +294,7 @@
       "cve": "CVE-2026-151754",
       "dateAdded": "2026-12-17",
       "product": "Barracuda Networks Email Security Gateway (ESG)",
-      "epss": 0.02784
+      "epss": 0.07256
     },
     {
       "cve": "CVE-2026-133146",
@@ -391,16 +321,10 @@
       "epss": 0.0086
     },
     {
-      "cve": "CVE-2026-131524",
-      "dateAdded": "2026-12-16",
-      "product": "Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software",
-      "epss": 0.09849
-    },
-    {
       "cve": "CVE-2026-120017",
       "dateAdded": "2026-12-16",
       "product": "SAP NetWeaver AS ABAP and ABAP Platform",
-      "epss": 0.01303
+      "epss": 0.01286
     },
     {
       "cve": "CVE-2025-46337",
@@ -515,18 +439,6 @@
       "dateAdded": "2026-11-25",
       "product": "Danfoss AK-SM 800A Series",
       "epss": 0.05092
-    },
-    {
-      "cve": "CVE-2026-132224",
-      "dateAdded": "2026-11-24",
-      "product": "Optimizely Web Experimentation",
-      "epss": 0.01121
-    },
-    {
-      "cve": "CVE-2026-131914",
-      "dateAdded": "2026-11-24",
-      "product": "Idunno AntiCsrf",
-      "epss": 0.04238
     }
   ]
 }
