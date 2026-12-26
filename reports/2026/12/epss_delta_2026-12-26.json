@@ -1,0 +1,538 @@
+{
+  "date": "2026-12-26",
+  "baseline_1d": "2026-12-25",
+  "baseline_7d": "2026-12-19",
+  "model_version": "v2026.06.15",
+  "warnings": [],
+  "kev_ok": true,
+  "kev_count": 1867,
+  "thresholds": {
+    "jump_1d": 0.2,
+    "jump_7d": 0.3,
+    "new_cve_min": 0.1,
+    "floor": 0.1
+  },
+  "epss_jump_not_in_kev": [
+    {
+      "cve": "CVE-2026-127507",
+      "epss": 0.50645,
+      "pct": 0.98975,
+      "epss_1d": 0.50645,
+      "epss_7d": 0.07308,
+      "pct_7d": 0.94656,
+      "d1": 0.0,
+      "d7": 0.4333699999999999,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2026-123007",
+      "epss": 0.9065,
+      "pct": 0.99806,
+      "epss_1d": 0.9065,
+      "epss_7d": 0.4884,
+      "pct_7d": 0.98933,
+      "d1": 0.0,
+      "d7": 0.41809999999999997,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2026-107328",
+      "epss": 0.42475,
+      "pct": 0.98774,
+      "epss_1d": 0.03161,
+      "epss_7d": 0.03161,
+      "pct_7d": 0.8867,
+      "d1": 0.39314000000000004,
+      "d7": 0.39314000000000004,
+      "reasons": [
+        "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2026-3854",
+      "epss": 0.80247,
+      "pct": 0.9963,
+      "epss_1d": 0.51563,
+      "epss_7d": 0.51563,
+      "pct_7d": 0.98994,
+      "d1": 0.28684,
+      "d7": 0.28684,
+      "reasons": [
+        "jump_1d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2026-66066",
+      "epss": 0.5339,
+      "pct": 0.99038,
+      "epss_1d": 0.32901,
+      "epss_7d": 0.32901,
+      "pct_7d": 0.98431,
+      "d1": 0.20489000000000002,
+      "d7": 0.20489000000000002,
+      "reasons": [
+        "jump_1d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2026-155980",
+      "epss": 0.12996,
+      "pct": 0.9655,
+      "epss_1d": 0.0263,
+      "epss_7d": null,
+      "pct_7d": null,
+      "d1": 0.10365999999999999,
+      "d7": null,
+      "reasons": [
+        "new_cve_high"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    }
+  ],
+  "epss_jump_in_kev": [
+    {
+      "cve": "CVE-2026-123890",
+      "epss": 0.74637,
+      "pct": 0.99517,
+      "epss_1d": 0.13788,
+      "epss_7d": 0.13788,
+      "pct_7d": 0.96694,
+      "d1": 0.60849,
+      "d7": 0.60849,
+      "reasons": [
+        "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-11-20",
+      "ransomware": false,
+      "product": "Broadcom VMware vCenter"
+    },
+    {
+      "cve": "CVE-2024-37152",
+      "epss": 0.80107,
+      "pct": 0.99627,
+      "epss_1d": 0.20011,
+      "epss_7d": 0.20011,
+      "pct_7d": 0.97567,
+      "d1": 0.6009599999999999,
+      "d7": 0.6009599999999999,
+      "reasons": [
+        "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-12-16",
+      "ransomware": false,
+      "product": "Argo Project Argo CD"
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "epss": 0.8246,
+      "pct": 0.99675,
+      "epss_1d": 0.8246,
+      "epss_7d": 0.26413,
+      "pct_7d": 0.98097,
+      "d1": 0.0,
+      "d7": 0.56047,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-12-23",
+      "ransomware": false,
+      "product": "Six Apart Movable Type"
+    },
+    {
+      "cve": "CVE-2026-120705",
+      "epss": 0.71814,
+      "pct": 0.99449,
+      "epss_1d": 0.71814,
+      "epss_7d": 0.39686,
+      "pct_7d": 0.98687,
+      "d1": 0.0,
+      "d7": 0.32128,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-11-27",
+      "ransomware": false,
+      "product": "OSGeo GeoServer"
+    },
+    {
+      "cve": "CVE-2019-1579",
+      "epss": 0.70269,
+      "pct": 0.9941,
+      "epss_1d": 0.44159,
+      "epss_7d": 0.44159,
+      "pct_7d": 0.98814,
+      "d1": 0.26110000000000005,
+      "d7": 0.26110000000000005,
+      "reasons": [
+        "jump_1d"
+      ],
+      "in_kev": true,
+      "kev_added": "2022-01-10",
+      "ransomware": true,
+      "product": "Palo Alto Networks PAN-OS"
+    },
+    {
+      "cve": "CVE-2024-40766",
+      "epss": 0.45335,
+      "pct": 0.98853,
+      "epss_1d": 0.2201,
+      "epss_7d": 0.2201,
+      "pct_7d": 0.97775,
+      "d1": 0.23324999999999999,
+      "d7": 0.23324999999999999,
+      "reasons": [
+        "jump_1d"
+      ],
+      "in_kev": true,
+      "kev_added": "2024-09-09",
+      "ransomware": true,
+      "product": "SonicWall SonicOS"
+    },
+    {
+      "cve": "CVE-2020-1464",
+      "epss": 0.62617,
+      "pct": 0.99232,
+      "epss_1d": 0.39655,
+      "epss_7d": 0.39655,
+      "pct_7d": 0.98685,
+      "d1": 0.22962,
+      "d7": 0.22962,
+      "reasons": [
+        "jump_1d"
+      ],
+      "in_kev": true,
+      "kev_added": "2021-11-03",
+      "ransomware": false,
+      "product": "Microsoft Windows"
+    },
+    {
+      "cve": "CVE-2016-1010",
+      "epss": 0.41677,
+      "pct": 0.98755,
+      "epss_1d": 0.19333,
+      "epss_7d": 0.19333,
+      "pct_7d": 0.9748,
+      "d1": 0.22343999999999997,
+      "d7": 0.22343999999999997,
+      "reasons": [
+        "jump_1d"
+      ],
+      "in_kev": true,
+      "kev_added": "2022-05-25",
+      "ransomware": false,
+      "product": "Adobe Flash Player and AIR"
+    },
+    {
+      "cve": "CVE-2026-131914",
+      "epss": 0.25743,
+      "pct": 0.98073,
+      "epss_1d": 0.04238,
+      "epss_7d": 0.04238,
+      "pct_7d": 0.91508,
+      "d1": 0.21505,
+      "d7": 0.21505,
+      "reasons": [
+        "jump_1d"
+      ],
+      "in_kev": true,
+      "kev_added": "2026-11-24",
+      "ransomware": false,
+      "product": "Idunno AntiCsrf"
+    },
+    {
+      "cve": "CVE-2022-21971",
+      "epss": 0.74277,
+      "pct": 0.99507,
+      "epss_1d": 0.53934,
+      "epss_7d": 0.53934,
+      "pct_7d": 0.99047,
+      "d1": 0.20343,
+      "d7": 0.20343,
+      "reasons": [
+        "jump_1d"
+      ],
+      "in_kev": true,
+      "kev_added": "2022-08-18",
+      "ransomware": false,
+      "product": "Microsoft Windows"
+    }
+  ],
+  "kev_new_7d": [
+    {
+      "cve": "CVE-2026-156442",
+      "dateAdded": "2026-12-23",
+      "product": "Quantum CatDV",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "dateAdded": "2026-12-23",
+      "product": "Quantum CatDV",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-125615",
+      "dateAdded": "2026-12-23",
+      "product": "Six Apart Movable Type",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "dateAdded": "2026-12-23",
+      "product": "Six Apart Movable Type",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-138442",
+      "dateAdded": "2026-12-22",
+      "product": "ServiceNow ServiceNow AI Platform",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "dateAdded": "2026-12-22",
+      "product": "Apple iOS and iPadOS",
+      "ransomware": false
+    }
+  ],
+  "kev_low_epss": [
+    {
+      "cve": "CVE-2026-156442",
+      "dateAdded": "2026-12-23",
+      "product": "Quantum CatDV",
+      "epss": 0.01143
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "dateAdded": "2026-12-23",
+      "product": "Quantum CatDV",
+      "epss": 0.01624
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "dateAdded": "2026-12-23",
+      "product": "Six Apart Movable Type",
+      "epss": 0.01298
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "dateAdded": "2026-12-22",
+      "product": "Apple iOS and iPadOS",
+      "epss": 0.01835
+    },
+    {
+      "cve": "CVE-2026-138442",
+      "dateAdded": "2026-12-22",
+      "product": "ServiceNow ServiceNow AI Platform",
+      "epss": 0.03327
+    },
+    {
+      "cve": "CVE-2026-155117",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.0057
+    },
+    {
+      "cve": "CVE-2026-155112",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.03128
+    },
+    {
+      "cve": "CVE-2026-155111",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.01739
+    },
+    {
+      "cve": "CVE-2026-152079",
+      "dateAdded": "2026-12-18",
+      "product": "Acronis Acronis Backup",
+      "epss": 0.03171
+    },
+    {
+      "cve": "CVE-2026-152070",
+      "dateAdded": "2026-12-18",
+      "product": "Acronis Acronis Backup",
+      "epss": 0.00916
+    },
+    {
+      "cve": "CVE-2026-146888",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.03843
+    },
+    {
+      "cve": "CVE-2026-146879",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.01376
+    },
+    {
+      "cve": "CVE-2026-146868",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab and MiVoice",
+      "epss": 0.02451
+    },
+    {
+      "cve": "CVE-2026-146859",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.0556
+    },
+    {
+      "cve": "CVE-2026-146857",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.01634
+    },
+    {
+      "cve": "CVE-2026-151754",
+      "dateAdded": "2026-12-17",
+      "product": "Barracuda Networks Email Security Gateway (ESG)",
+      "epss": 0.07256
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "dateAdded": "2026-12-17",
+      "product": "Ping Identity PingAM",
+      "epss": 0.02874
+    },
+    {
+      "cve": "CVE-2026-58073",
+      "dateAdded": "2026-12-16",
+      "product": "Veeam Service Provider Console",
+      "epss": 0.0163
+    },
+    {
+      "cve": "CVE-2026-58072",
+      "dateAdded": "2026-12-16",
+      "product": "Veeam Service Provider Console",
+      "epss": 0.01444
+    },
+    {
+      "cve": "CVE-2026-41225",
+      "dateAdded": "2026-12-16",
+      "product": "F5 BIG-IP",
+      "epss": 0.0086
+    },
+    {
+      "cve": "CVE-2026-120017",
+      "dateAdded": "2026-12-16",
+      "product": "SAP NetWeaver AS ABAP and ABAP Platform",
+      "epss": 0.01286
+    },
+    {
+      "cve": "CVE-2025-46337",
+      "dateAdded": "2026-12-16",
+      "product": "ADOdb ADOdb",
+      "epss": 0.01602
+    },
+    {
+      "cve": "CVE-2025-4576",
+      "dateAdded": "2026-12-16",
+      "product": "Liferay Portal and DXP",
+      "epss": 0.03507
+    },
+    {
+      "cve": "CVE-2024-38474",
+      "dateAdded": "2026-12-16",
+      "product": "Apache HTTP Server",
+      "epss": 0.05016
+    },
+    {
+      "cve": "CVE-2024-3157",
+      "dateAdded": "2026-12-16",
+      "product": "Google Chromium",
+      "epss": 0.01891
+    },
+    {
+      "cve": "CVE-2024-25608",
+      "dateAdded": "2026-12-16",
+      "product": "Liferay Portal and DXP",
+      "epss": 0.02058
+    },
+    {
+      "cve": "CVE-2022-32793",
+      "dateAdded": "2026-12-16",
+      "product": "Apple Multiple Products",
+      "epss": 0.02247
+    },
+    {
+      "cve": "CVE-2022-26771",
+      "dateAdded": "2026-12-16",
+      "product": "Apple Multiple Products",
+      "epss": 0.028
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "dateAdded": "2026-12-10",
+      "product": "Palo Alto Networks PAN-OS",
+      "epss": 0.05104
+    },
+    {
+      "cve": "CVE-2026-52910",
+      "dateAdded": "2026-12-09",
+      "product": "Linux Kernel",
+      "epss": 0.00668
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "dateAdded": "2026-12-09",
+      "product": "Meta Platforms WhatsApp",
+      "epss": 0.02656
+    },
+    {
+      "cve": "CVE-2026-144435",
+      "dateAdded": "2026-12-09",
+      "product": "F5 AI Guardrails and Red Team",
+      "epss": 0.05105
+    },
+    {
+      "cve": "CVE-2026-87887",
+      "dateAdded": "2026-12-03",
+      "product": "Acronis Acronis Backup",
+      "epss": 0.04853
+    },
+    {
+      "cve": "CVE-2026-125160",
+      "dateAdded": "2026-11-30",
+      "product": "TYPO3 TYPO3 CMS",
+      "epss": 0.00912
+    }
+  ]
+}
