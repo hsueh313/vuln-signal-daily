@@ -1,16 +1,18 @@
-# EPSS 漲幅日報 2026-12-27
+# EPSS 漲幅日報 2026-12-28
 
-- 比較基準：1 日 = 2026-12-26，7 日 = 2026-12-20
+- 比較基準：1 日 = 2026-12-27，7 日 = 2026-12-21
 - 模型版本：v2026.06.15
 - 門檻：1d ≥ 0.2、7d ≥ 0.3、新 CVE ≥ 0.1，且分數 ≥ 0.1
 
-## 1. 漲幅大、尚未進 KEV（預警空窗）：3 筆
+## 1. 漲幅大、尚未進 KEV（預警空窗）：5 筆
 
 | CVE | EPSS | 1日前 | 7日前 | Δ7d | 百分位(7日前→今) | 觸發 | KEV/勒索 |
 |---|---|---|---|---|---|---|---|
+| [CVE-2004-1366](https://nvd.nist.gov/vuln/detail/CVE-2004-1366) | 0.656 | 0.155 | 0.155 | 0.501 | 0.97→0.99 | jump_1d,jump_7d |  |
 | [CVE-2026-127507](https://nvd.nist.gov/vuln/detail/CVE-2026-127507) | 0.506 | 0.506 | 0.073 | 0.433 | 0.95→0.99 | jump_7d |  |
-| [CVE-2026-123007](https://nvd.nist.gov/vuln/detail/CVE-2026-123007) | 0.906 | 0.906 | 0.488 | 0.418 | 0.99→1.00 | jump_7d |  |
 | [CVE-2026-107328](https://nvd.nist.gov/vuln/detail/CVE-2026-107328) | 0.425 | 0.425 | 0.032 | 0.393 | 0.89→0.99 | jump_7d |  |
+| [CVE-2004-1365](https://nvd.nist.gov/vuln/detail/CVE-2004-1365) | 0.406 | 0.074 | 0.074 | 0.332 | 0.95→0.99 | jump_1d,jump_7d |  |
+| [CVE-2004-1367](https://nvd.nist.gov/vuln/detail/CVE-2004-1367) | 0.402 | 0.073 | 0.073 | 0.329 | 0.95→0.99 | jump_1d,jump_7d |  |
 
 ## 2. 漲幅大、已在 KEV：4 筆
 
@@ -25,8 +27,8 @@
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
-| CVE-2026-156442 | 2026-12-23 | Quantum CatDV |  | 0.011 |
-| CVE-2026-156441 | 2026-12-23 | Quantum CatDV |  | 0.016 |
+| CVE-2026-156442 | 2026-12-23 | Quantum CatDV |  | 0.022 |
+| CVE-2026-156441 | 2026-12-23 | Quantum CatDV |  | 0.030 |
 | CVE-2026-125615 | 2026-12-23 | Six Apart Movable Type |  | 0.825 |
 | CVE-2026-144980 | 2026-12-23 | Six Apart Movable Type |  | 0.013 |
 | CVE-2026-138442 | 2026-12-22 | ServiceNow ServiceNow AI Platform |  | 0.033 |
@@ -36,8 +38,8 @@
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
-| CVE-2026-156442 | 2026-12-23 | Quantum CatDV | 0.011 |
-| CVE-2026-156441 | 2026-12-23 | Quantum CatDV | 0.016 |
+| CVE-2026-156442 | 2026-12-23 | Quantum CatDV | 0.022 |
+| CVE-2026-156441 | 2026-12-23 | Quantum CatDV | 0.030 |
 | CVE-2026-144980 | 2026-12-23 | Six Apart Movable Type | 0.013 |
 | CVE-2026-145459 | 2026-12-22 | Apple iOS and iPadOS | 0.018 |
 | CVE-2026-138442 | 2026-12-22 | ServiceNow ServiceNow AI Platform | 0.033 |
