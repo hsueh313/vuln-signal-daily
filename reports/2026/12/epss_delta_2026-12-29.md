@@ -22,10 +22,14 @@
 | [CVE-2026-125615](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) | 0.825 | 0.825 | 0.264 | 0.560 | 0.98→1.00 | jump_7d | KEV 2026-12-23 |
 | [CVE-2026-90436](https://nvd.nist.gov/vuln/detail/CVE-2026-90436) | 0.995 | 0.719 | 0.719 | 0.276 | 0.99→1.00 | jump_1d | KEV 2026-11-18 |
 
-## 3. KEV 近 7 天新增：9 筆
+## 3. KEV 近 7 天新增：13 筆
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
+| CVE-2026-161211 | 2026-12-29 | Validator Nu.Validator |  | 0.030 |
+| CVE-2026-52728 | 2026-12-29 | pluginsGLPI GenericObject |  | 0.007 |
+| CVE-2020-15175 | 2026-12-29 | GLPI Project / Teclib GLPI |  | 0.699 |
+| CVE-2026-149358 | 2026-12-29 | CAREL boss Supervisors |  | - |
 | CVE-2026-152654 | 2026-12-28 | SonicWall SMA1000 Appliances |  | 0.027 |
 | CVE-2026-139968 | 2026-12-28 | Six Apart Movable Type |  | 0.088 |
 | CVE-2026-155261 | 2026-12-28 | Rocket Software Rocket Terminal Emulator |  | 0.014 |
@@ -36,10 +40,12 @@
 | CVE-2026-138442 | 2026-12-22 | ServiceNow ServiceNow AI Platform |  | 0.033 |
 | CVE-2026-145459 | 2026-12-22 | Apple iOS and iPadOS |  | 0.018 |
 
-## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：37 筆
+## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：39 筆
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
+| CVE-2026-52728 | 2026-12-29 | pluginsGLPI GenericObject | 0.007 |
+| CVE-2026-161211 | 2026-12-29 | Validator Nu.Validator | 0.030 |
 | CVE-2026-155261 | 2026-12-28 | Rocket Software Rocket Terminal Emulator | 0.014 |
 | CVE-2026-152654 | 2026-12-28 | SonicWall SMA1000 Appliances | 0.027 |
 | CVE-2026-139968 | 2026-12-28 | Six Apart Movable Type | 0.088 |
