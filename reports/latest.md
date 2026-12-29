@@ -1,18 +1,17 @@
-# EPSS 漲幅日報 2026-12-28
+# EPSS 漲幅日報 2026-12-29
 
-- 比較基準：1 日 = 2026-12-27，7 日 = 2026-12-21
+- 比較基準：1 日 = 2026-12-28，7 日 = 2026-12-22
 - 模型版本：v2026.06.15
 - 門檻：1d ≥ 0.2、7d ≥ 0.3、新 CVE ≥ 0.1，且分數 ≥ 0.1
 
-## 1. 漲幅大、尚未進 KEV（預警空窗）：5 筆
+## 1. 漲幅大、尚未進 KEV（預警空窗）：4 筆
 
 | CVE | EPSS | 1日前 | 7日前 | Δ7d | 百分位(7日前→今) | 觸發 | KEV/勒索 |
 |---|---|---|---|---|---|---|---|
-| [CVE-2004-1366](https://nvd.nist.gov/vuln/detail/CVE-2004-1366) | 0.656 | 0.155 | 0.155 | 0.501 | 0.97→0.99 | jump_1d,jump_7d |  |
-| [CVE-2026-127507](https://nvd.nist.gov/vuln/detail/CVE-2026-127507) | 0.506 | 0.506 | 0.073 | 0.433 | 0.95→0.99 | jump_7d |  |
+| [CVE-2004-1366](https://nvd.nist.gov/vuln/detail/CVE-2004-1366) | 0.656 | 0.656 | 0.155 | 0.501 | 0.97→0.99 | jump_7d |  |
 | [CVE-2026-107328](https://nvd.nist.gov/vuln/detail/CVE-2026-107328) | 0.425 | 0.425 | 0.032 | 0.393 | 0.89→0.99 | jump_7d |  |
-| [CVE-2004-1365](https://nvd.nist.gov/vuln/detail/CVE-2004-1365) | 0.406 | 0.074 | 0.074 | 0.332 | 0.95→0.99 | jump_1d,jump_7d |  |
-| [CVE-2004-1367](https://nvd.nist.gov/vuln/detail/CVE-2004-1367) | 0.402 | 0.073 | 0.073 | 0.329 | 0.95→0.99 | jump_1d,jump_7d |  |
+| [CVE-2004-1365](https://nvd.nist.gov/vuln/detail/CVE-2004-1365) | 0.406 | 0.406 | 0.074 | 0.332 | 0.95→0.99 | jump_7d |  |
+| [CVE-2004-1367](https://nvd.nist.gov/vuln/detail/CVE-2004-1367) | 0.402 | 0.402 | 0.073 | 0.329 | 0.95→0.99 | jump_7d |  |
 
 ## 2. 漲幅大、已在 KEV：4 筆
 
@@ -21,15 +20,15 @@
 | [CVE-2026-123890](https://nvd.nist.gov/vuln/detail/CVE-2026-123890) | 0.746 | 0.746 | 0.138 | 0.608 | 0.97→1.00 | jump_7d | KEV 2026-11-20 |
 | [CVE-2024-37152](https://nvd.nist.gov/vuln/detail/CVE-2024-37152) | 0.801 | 0.801 | 0.200 | 0.601 | 0.98→1.00 | jump_7d | KEV 2026-12-16 |
 | [CVE-2026-125615](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) | 0.825 | 0.825 | 0.264 | 0.560 | 0.98→1.00 | jump_7d | KEV 2026-12-23 |
-| [CVE-2026-120705](https://nvd.nist.gov/vuln/detail/CVE-2026-120705) | 0.718 | 0.718 | 0.397 | 0.321 | 0.99→0.99 | jump_7d | KEV 2026-11-27 |
+| [CVE-2026-90436](https://nvd.nist.gov/vuln/detail/CVE-2026-90436) | 0.995 | 0.719 | 0.719 | 0.276 | 0.99→1.00 | jump_1d | KEV 2026-11-18 |
 
 ## 3. KEV 近 7 天新增：9 筆
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
-| CVE-2026-152654 | 2026-12-28 | SonicWall SMA1000 Appliances |  | 0.020 |
-| CVE-2026-139968 | 2026-12-28 | Six Apart Movable Type |  | 0.022 |
-| CVE-2026-155261 | 2026-12-28 | Rocket Software Rocket Terminal Emulator |  | 0.006 |
+| CVE-2026-152654 | 2026-12-28 | SonicWall SMA1000 Appliances |  | 0.027 |
+| CVE-2026-139968 | 2026-12-28 | Six Apart Movable Type |  | 0.088 |
+| CVE-2026-155261 | 2026-12-28 | Rocket Software Rocket Terminal Emulator |  | 0.014 |
 | CVE-2026-156442 | 2026-12-23 | Quantum CatDV |  | 0.022 |
 | CVE-2026-156441 | 2026-12-23 | Quantum CatDV |  | 0.030 |
 | CVE-2026-125615 | 2026-12-23 | Six Apart Movable Type |  | 0.825 |
@@ -41,9 +40,9 @@
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
-| CVE-2026-155261 | 2026-12-28 | Rocket Software Rocket Terminal Emulator | 0.006 |
-| CVE-2026-152654 | 2026-12-28 | SonicWall SMA1000 Appliances | 0.020 |
-| CVE-2026-139968 | 2026-12-28 | Six Apart Movable Type | 0.022 |
+| CVE-2026-155261 | 2026-12-28 | Rocket Software Rocket Terminal Emulator | 0.014 |
+| CVE-2026-152654 | 2026-12-28 | SonicWall SMA1000 Appliances | 0.027 |
+| CVE-2026-139968 | 2026-12-28 | Six Apart Movable Type | 0.088 |
 | CVE-2026-156442 | 2026-12-23 | Quantum CatDV | 0.022 |
 | CVE-2026-156441 | 2026-12-23 | Quantum CatDV | 0.030 |
 | CVE-2026-144980 | 2026-12-23 | Six Apart Movable Type | 0.013 |
