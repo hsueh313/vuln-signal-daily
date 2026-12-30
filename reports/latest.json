@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-29",
-  "baseline_1d": "2026-12-28",
-  "baseline_7d": "2026-12-22",
+  "date": "2026-12-30",
+  "baseline_1d": "2026-12-29",
+  "baseline_7d": "2026-12-23",
   "model_version": "v2026.06.15",
   "warnings": [],
   "kev_ok": true,
@@ -16,10 +16,10 @@
     {
       "cve": "CVE-2004-1366",
       "epss": 0.65606,
-      "pct": 0.99302,
+      "pct": 0.99303,
       "epss_1d": 0.65606,
       "epss_7d": 0.15495,
-      "pct_7d": 0.96978,
+      "pct_7d": 0.96987,
       "d1": 0.0,
       "d7": 0.5011099999999999,
       "reasons": [
@@ -33,10 +33,10 @@
     {
       "cve": "CVE-2026-107328",
       "epss": 0.42475,
-      "pct": 0.98778,
+      "pct": 0.98781,
       "epss_1d": 0.42475,
       "epss_7d": 0.03161,
-      "pct_7d": 0.88698,
+      "pct_7d": 0.8873,
       "d1": 0.0,
       "d7": 0.39314000000000004,
       "reasons": [
@@ -50,10 +50,10 @@
     {
       "cve": "CVE-2004-1365",
       "epss": 0.40565,
-      "pct": 0.98724,
+      "pct": 0.98727,
       "epss_1d": 0.40565,
       "epss_7d": 0.07362,
-      "pct_7d": 0.94699,
+      "pct_7d": 0.94715,
       "d1": 0.0,
       "d7": 0.33203,
       "reasons": [
@@ -67,14 +67,32 @@
     {
       "cve": "CVE-2004-1367",
       "epss": 0.40182,
-      "pct": 0.98713,
+      "pct": 0.98716,
       "epss_1d": 0.40182,
       "epss_7d": 0.07275,
-      "pct_7d": 0.94653,
+      "pct_7d": 0.94668,
       "d1": 0.0,
       "d7": 0.32907000000000003,
       "reasons": [
         "jump_7d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2026-149118",
+      "epss": 0.29311,
+      "pct": 0.98279,
+      "epss_1d": 0.02457,
+      "epss_7d": null,
+      "pct_7d": null,
+      "d1": 0.26854,
+      "d7": null,
+      "reasons": [
+        "jump_1d",
+        "new_cve_high"
       ],
       "in_kev": false,
       "kev_added": "",
@@ -86,10 +104,10 @@
     {
       "cve": "CVE-2026-123890",
       "epss": 0.74637,
-      "pct": 0.99517,
+      "pct": 0.99518,
       "epss_1d": 0.74637,
       "epss_7d": 0.13788,
-      "pct_7d": 0.96702,
+      "pct_7d": 0.96712,
       "d1": 0.0,
       "d7": 0.60849,
       "reasons": [
@@ -103,10 +121,10 @@
     {
       "cve": "CVE-2024-37152",
       "epss": 0.80107,
-      "pct": 0.99627,
+      "pct": 0.99628,
       "epss_1d": 0.80107,
       "epss_7d": 0.20011,
-      "pct_7d": 0.97574,
+      "pct_7d": 0.97581,
       "d1": 0.0,
       "d7": 0.6009599999999999,
       "reasons": [
@@ -123,7 +141,7 @@
       "pct": 0.99675,
       "epss_1d": 0.8246,
       "epss_7d": 0.26413,
-      "pct_7d": 0.98103,
+      "pct_7d": 0.98109,
       "d1": 0.0,
       "d7": 0.56047,
       "reasons": [
@@ -133,23 +151,6 @@
       "kev_added": "2026-12-23",
       "ransomware": false,
       "product": "Six Apart Movable Type"
-    },
-    {
-      "cve": "CVE-2026-90436",
-      "epss": 0.99476,
-      "pct": 0.99943,
-      "epss_1d": 0.71864,
-      "epss_7d": 0.71864,
-      "pct_7d": 0.99449,
-      "d1": 0.27612000000000003,
-      "d7": 0.27612000000000003,
-      "reasons": [
-        "jump_1d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-11-18",
-      "ransomware": false,
-      "product": "Apache Axis"
     }
   ],
   "kev_new_7d": [
@@ -218,18 +219,6 @@
       "dateAdded": "2026-12-23",
       "product": "Six Apart Movable Type",
       "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-138442",
-      "dateAdded": "2026-12-22",
-      "product": "ServiceNow ServiceNow AI Platform",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-145459",
-      "dateAdded": "2026-12-22",
-      "product": "Apple iOS and iPadOS",
-      "ransomware": false
     }
   ],
   "kev_low_epss": [
@@ -237,31 +226,31 @@
       "cve": "CVE-2026-52728",
       "dateAdded": "2026-12-29",
       "product": "pluginsGLPI GenericObject",
-      "epss": 0.00685
+      "epss": 0.02113
     },
     {
       "cve": "CVE-2026-161211",
       "dateAdded": "2026-12-29",
       "product": "Validator Nu.Validator",
-      "epss": 0.02955
+      "epss": 0.06258
     },
     {
       "cve": "CVE-2026-155261",
       "dateAdded": "2026-12-28",
       "product": "Rocket Software Rocket Terminal Emulator",
-      "epss": 0.01396
+      "epss": 0.01601
     },
     {
       "cve": "CVE-2026-152654",
       "dateAdded": "2026-12-28",
       "product": "SonicWall SMA1000 Appliances",
-      "epss": 0.02665
+      "epss": 0.02702
     },
     {
       "cve": "CVE-2026-139968",
       "dateAdded": "2026-12-28",
       "product": "Six Apart Movable Type",
-      "epss": 0.08812
+      "epss": 0.09362
     },
     {
       "cve": "CVE-2026-156442",
@@ -381,7 +370,7 @@
       "cve": "CVE-2026-41225",
       "dateAdded": "2026-12-16",
       "product": "F5 BIG-IP",
-      "epss": 0.0086
+      "epss": 0.00879
     },
     {
       "cve": "CVE-2026-120017",
