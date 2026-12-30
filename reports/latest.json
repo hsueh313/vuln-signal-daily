@@ -5,7 +5,7 @@
   "model_version": "v2026.06.15",
   "warnings": [],
   "kev_ok": true,
-  "kev_count": 1874,
+  "kev_count": 1882,
   "thresholds": {
     "jump_1d": 0.2,
     "jump_7d": 0.3,
@@ -155,6 +155,54 @@
   ],
   "kev_new_7d": [
     {
+      "cve": "CVE-2026-107105",
+      "dateAdded": "2026-12-30",
+      "product": "Trellix Trellix HX Console",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-149566",
+      "dateAdded": "2026-12-30",
+      "product": "Broadcom VMware vCenter",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-13403",
+      "dateAdded": "2026-12-30",
+      "product": "Trellix Trellix HX Console",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-107101",
+      "dateAdded": "2026-12-30",
+      "product": "Trellix Trellix HX Console",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-94182",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut PaperCut NG/MF",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-160616",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut PaperCut NG/MF",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-160618",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut NG/MF",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-160619",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut MF",
+      "ransomware": false
+    },
+    {
       "cve": "CVE-2026-161211",
       "dateAdded": "2026-12-29",
       "product": "Validator Nu.Validator",
@@ -222,6 +270,54 @@
     }
   ],
   "kev_low_epss": [
+    {
+      "cve": "CVE-2026-94182",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut PaperCut NG/MF",
+      "epss": 0.0076
+    },
+    {
+      "cve": "CVE-2026-160619",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut MF",
+      "epss": 0.01479
+    },
+    {
+      "cve": "CVE-2026-160618",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut NG/MF",
+      "epss": 0.00613
+    },
+    {
+      "cve": "CVE-2026-160616",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut PaperCut NG/MF",
+      "epss": 0.0054
+    },
+    {
+      "cve": "CVE-2026-149566",
+      "dateAdded": "2026-12-30",
+      "product": "Broadcom VMware vCenter",
+      "epss": 0.01263
+    },
+    {
+      "cve": "CVE-2026-13403",
+      "dateAdded": "2026-12-30",
+      "product": "Trellix Trellix HX Console",
+      "epss": 0.00679
+    },
+    {
+      "cve": "CVE-2026-107105",
+      "dateAdded": "2026-12-30",
+      "product": "Trellix Trellix HX Console",
+      "epss": 0.00798
+    },
+    {
+      "cve": "CVE-2026-107101",
+      "dateAdded": "2026-12-30",
+      "product": "Trellix Trellix HX Console",
+      "epss": 0.00808
+    },
     {
       "cve": "CVE-2026-52728",
       "dateAdded": "2026-12-29",

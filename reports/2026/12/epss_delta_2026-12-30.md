@@ -22,10 +22,18 @@
 | [CVE-2024-37152](https://nvd.nist.gov/vuln/detail/CVE-2024-37152) | 0.801 | 0.801 | 0.200 | 0.601 | 0.98→1.00 | jump_7d | KEV 2026-12-16 |
 | [CVE-2026-125615](https://nvd.nist.gov/vuln/detail/CVE-2026-125615) | 0.825 | 0.825 | 0.264 | 0.560 | 0.98→1.00 | jump_7d | KEV 2026-12-23 |
 
-## 3. KEV 近 7 天新增：11 筆
+## 3. KEV 近 7 天新增：19 筆
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
+| CVE-2026-107105 | 2026-12-30 | Trellix Trellix HX Console |  | 0.008 |
+| CVE-2026-149566 | 2026-12-30 | Broadcom VMware vCenter |  | 0.013 |
+| CVE-2026-13403 | 2026-12-30 | Trellix Trellix HX Console |  | 0.007 |
+| CVE-2026-107101 | 2026-12-30 | Trellix Trellix HX Console |  | 0.008 |
+| CVE-2026-94182 | 2026-12-30 | PaperCut PaperCut NG/MF |  | 0.008 |
+| CVE-2026-160616 | 2026-12-30 | PaperCut PaperCut NG/MF |  | 0.005 |
+| CVE-2026-160618 | 2026-12-30 | PaperCut NG/MF |  | 0.006 |
+| CVE-2026-160619 | 2026-12-30 | PaperCut MF |  | 0.015 |
 | CVE-2026-161211 | 2026-12-29 | Validator Nu.Validator |  | 0.063 |
 | CVE-2026-52728 | 2026-12-29 | pluginsGLPI GenericObject |  | 0.021 |
 | CVE-2020-15175 | 2026-12-29 | GLPI Project / Teclib GLPI |  | 0.698 |
@@ -38,10 +46,18 @@
 | CVE-2026-125615 | 2026-12-23 | Six Apart Movable Type |  | 0.825 |
 | CVE-2026-144980 | 2026-12-23 | Six Apart Movable Type |  | 0.013 |
 
-## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：39 筆
+## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：47 筆
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
+| CVE-2026-94182 | 2026-12-30 | PaperCut PaperCut NG/MF | 0.008 |
+| CVE-2026-160619 | 2026-12-30 | PaperCut MF | 0.015 |
+| CVE-2026-160618 | 2026-12-30 | PaperCut NG/MF | 0.006 |
+| CVE-2026-160616 | 2026-12-30 | PaperCut PaperCut NG/MF | 0.005 |
+| CVE-2026-149566 | 2026-12-30 | Broadcom VMware vCenter | 0.013 |
+| CVE-2026-13403 | 2026-12-30 | Trellix Trellix HX Console | 0.007 |
+| CVE-2026-107105 | 2026-12-30 | Trellix Trellix HX Console | 0.008 |
+| CVE-2026-107101 | 2026-12-30 | Trellix Trellix HX Console | 0.008 |
 | CVE-2026-52728 | 2026-12-29 | pluginsGLPI GenericObject | 0.021 |
 | CVE-2026-161211 | 2026-12-29 | Validator Nu.Validator | 0.063 |
 | CVE-2026-155261 | 2026-12-28 | Rocket Software Rocket Terminal Emulator | 0.016 |
