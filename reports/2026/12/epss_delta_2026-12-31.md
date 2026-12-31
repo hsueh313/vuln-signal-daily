@@ -21,10 +21,11 @@
 | [CVE-2026-123890](https://nvd.nist.gov/vuln/detail/CVE-2026-123890) | 0.746 | 0.746 | 0.138 | 0.608 | 0.97→1.00 | jump_7d | KEV 2026-11-20 |
 | [CVE-2024-37152](https://nvd.nist.gov/vuln/detail/CVE-2024-37152) | 0.801 | 0.801 | 0.200 | 0.601 | 0.98→1.00 | jump_7d | KEV 2026-12-16 |
 
-## 3. KEV 近 7 天新增：15 筆
+## 3. KEV 近 7 天新增：16 筆
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
+| CVE-2026-160777 | 2026-12-31 | Halo Service Solutions HaloPSA |  | 0.014 |
 | CVE-2026-107105 | 2026-12-30 | Trellix Trellix HX Console |  | 0.014 |
 | CVE-2026-149566 | 2026-12-30 | Broadcom VMware vCenter |  | 0.022 |
 | CVE-2026-13403 | 2026-12-30 | Trellix Trellix HX Console |  | 0.017 |
@@ -41,10 +42,11 @@
 | CVE-2026-139968 | 2026-12-28 | Six Apart Movable Type |  | 0.094 |
 | CVE-2026-155261 | 2026-12-28 | Rocket Software Rocket Terminal Emulator |  | 0.016 |
 
-## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：46 筆
+## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：47 筆
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
+| CVE-2026-160777 | 2026-12-31 | Halo Service Solutions HaloPSA | 0.014 |
 | CVE-2026-94182 | 2026-12-30 | PaperCut PaperCut NG/MF | 0.017 |
 | CVE-2026-160619 | 2026-12-30 | PaperCut MF | 0.039 |
 | CVE-2026-160618 | 2026-12-30 | PaperCut NG/MF | 0.010 |

@@ -5,7 +5,7 @@
   "model_version": "v2026.06.15",
   "warnings": [],
   "kev_ok": true,
-  "kev_count": 1882,
+  "kev_count": 1883,
   "thresholds": {
     "jump_1d": 0.2,
     "jump_7d": 0.3,
@@ -137,6 +137,12 @@
   ],
   "kev_new_7d": [
     {
+      "cve": "CVE-2026-160777",
+      "dateAdded": "2026-12-31",
+      "product": "Halo Service Solutions HaloPSA",
+      "ransomware": false
+    },
+    {
       "cve": "CVE-2026-107105",
       "dateAdded": "2026-12-30",
       "product": "Trellix Trellix HX Console",
@@ -228,6 +234,12 @@
     }
   ],
   "kev_low_epss": [
+    {
+      "cve": "CVE-2026-160777",
+      "dateAdded": "2026-12-31",
+      "product": "Halo Service Solutions HaloPSA",
+      "epss": 0.01446
+    },
     {
       "cve": "CVE-2026-94182",
       "dateAdded": "2026-12-30",
