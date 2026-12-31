@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-30",
-  "baseline_1d": "2026-12-29",
-  "baseline_7d": "2026-12-23",
+  "date": "2026-12-31",
+  "baseline_1d": "2026-12-30",
+  "baseline_7d": "2026-12-24",
   "model_version": "v2026.06.15",
   "warnings": [],
   "kev_ok": true,
@@ -16,10 +16,10 @@
     {
       "cve": "CVE-2004-1366",
       "epss": 0.65606,
-      "pct": 0.99303,
+      "pct": 0.99304,
       "epss_1d": 0.65606,
       "epss_7d": 0.15495,
-      "pct_7d": 0.96987,
+      "pct_7d": 0.96991,
       "d1": 0.0,
       "d7": 0.5011099999999999,
       "reasons": [
@@ -33,10 +33,10 @@
     {
       "cve": "CVE-2026-107328",
       "epss": 0.42475,
-      "pct": 0.98781,
+      "pct": 0.98782,
       "epss_1d": 0.42475,
       "epss_7d": 0.03161,
-      "pct_7d": 0.8873,
+      "pct_7d": 0.88743,
       "d1": 0.0,
       "d7": 0.39314000000000004,
       "reasons": [
@@ -50,10 +50,10 @@
     {
       "cve": "CVE-2004-1365",
       "epss": 0.40565,
-      "pct": 0.98727,
+      "pct": 0.98728,
       "epss_1d": 0.40565,
       "epss_7d": 0.07362,
-      "pct_7d": 0.94715,
+      "pct_7d": 0.94721,
       "d1": 0.0,
       "d7": 0.33203,
       "reasons": [
@@ -67,10 +67,10 @@
     {
       "cve": "CVE-2004-1367",
       "epss": 0.40182,
-      "pct": 0.98716,
+      "pct": 0.98718,
       "epss_1d": 0.40182,
       "epss_7d": 0.07275,
-      "pct_7d": 0.94668,
+      "pct_7d": 0.94675,
       "d1": 0.0,
       "d7": 0.32907000000000003,
       "reasons": [
@@ -84,14 +84,13 @@
     {
       "cve": "CVE-2026-149118",
       "epss": 0.29311,
-      "pct": 0.98279,
-      "epss_1d": 0.02457,
+      "pct": 0.9828,
+      "epss_1d": 0.29311,
       "epss_7d": null,
       "pct_7d": null,
-      "d1": 0.26854,
+      "d1": 0.0,
       "d7": null,
       "reasons": [
-        "jump_1d",
         "new_cve_high"
       ],
       "in_kev": false,
@@ -104,10 +103,10 @@
     {
       "cve": "CVE-2026-123890",
       "epss": 0.74637,
-      "pct": 0.99518,
+      "pct": 0.99519,
       "epss_1d": 0.74637,
       "epss_7d": 0.13788,
-      "pct_7d": 0.96712,
+      "pct_7d": 0.96717,
       "d1": 0.0,
       "d7": 0.60849,
       "reasons": [
@@ -124,7 +123,7 @@
       "pct": 0.99628,
       "epss_1d": 0.80107,
       "epss_7d": 0.20011,
-      "pct_7d": 0.97581,
+      "pct_7d": 0.97585,
       "d1": 0.0,
       "d7": 0.6009599999999999,
       "reasons": [
@@ -134,23 +133,6 @@
       "kev_added": "2026-12-16",
       "ransomware": false,
       "product": "Argo Project Argo CD"
-    },
-    {
-      "cve": "CVE-2026-125615",
-      "epss": 0.8246,
-      "pct": 0.99675,
-      "epss_1d": 0.8246,
-      "epss_7d": 0.26413,
-      "pct_7d": 0.98109,
-      "d1": 0.0,
-      "d7": 0.56047,
-      "reasons": [
-        "jump_7d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-12-23",
-      "ransomware": false,
-      "product": "Six Apart Movable Type"
     }
   ],
   "kev_new_7d": [
@@ -243,30 +225,6 @@
       "dateAdded": "2026-12-28",
       "product": "Rocket Software Rocket Terminal Emulator",
       "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-156442",
-      "dateAdded": "2026-12-23",
-      "product": "Quantum CatDV",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-156441",
-      "dateAdded": "2026-12-23",
-      "product": "Quantum CatDV",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-125615",
-      "dateAdded": "2026-12-23",
-      "product": "Six Apart Movable Type",
-      "ransomware": false
-    },
-    {
-      "cve": "CVE-2026-144980",
-      "dateAdded": "2026-12-23",
-      "product": "Six Apart Movable Type",
-      "ransomware": false
     }
   ],
   "kev_low_epss": [
@@ -274,49 +232,49 @@
       "cve": "CVE-2026-94182",
       "dateAdded": "2026-12-30",
       "product": "PaperCut PaperCut NG/MF",
-      "epss": 0.0076
+      "epss": 0.01693
     },
     {
       "cve": "CVE-2026-160619",
       "dateAdded": "2026-12-30",
       "product": "PaperCut MF",
-      "epss": 0.01479
+      "epss": 0.03891
     },
     {
       "cve": "CVE-2026-160618",
       "dateAdded": "2026-12-30",
       "product": "PaperCut NG/MF",
-      "epss": 0.00613
+      "epss": 0.01024
     },
     {
       "cve": "CVE-2026-160616",
       "dateAdded": "2026-12-30",
       "product": "PaperCut PaperCut NG/MF",
-      "epss": 0.0054
+      "epss": 0.00983
     },
     {
       "cve": "CVE-2026-149566",
       "dateAdded": "2026-12-30",
       "product": "Broadcom VMware vCenter",
-      "epss": 0.01263
+      "epss": 0.02206
     },
     {
       "cve": "CVE-2026-13403",
       "dateAdded": "2026-12-30",
       "product": "Trellix Trellix HX Console",
-      "epss": 0.00679
+      "epss": 0.0167
     },
     {
       "cve": "CVE-2026-107105",
       "dateAdded": "2026-12-30",
       "product": "Trellix Trellix HX Console",
-      "epss": 0.00798
+      "epss": 0.01399
     },
     {
       "cve": "CVE-2026-107101",
       "dateAdded": "2026-12-30",
       "product": "Trellix Trellix HX Console",
-      "epss": 0.00808
+      "epss": 0.01346
     },
     {
       "cve": "CVE-2026-52728",
@@ -340,7 +298,7 @@
       "cve": "CVE-2026-152654",
       "dateAdded": "2026-12-28",
       "product": "SonicWall SMA1000 Appliances",
-      "epss": 0.02702
+      "epss": 0.0739
     },
     {
       "cve": "CVE-2026-139968",
@@ -545,12 +503,6 @@
       "dateAdded": "2026-12-03",
       "product": "Acronis Acronis Backup",
       "epss": 0.04853
-    },
-    {
-      "cve": "CVE-2026-125160",
-      "dateAdded": "2026-11-30",
-      "product": "TYPO3 TYPO3 CMS",
-      "epss": 0.00912
     }
   ]
 }
