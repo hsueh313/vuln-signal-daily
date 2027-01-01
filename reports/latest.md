@@ -1,6 +1,6 @@
-# EPSS 漲幅日報 2026-12-31
+# EPSS 漲幅日報 2027-01-01
 
-- 比較基準：1 日 = 2026-12-30，7 日 = 2026-12-24
+- 比較基準：1 日 = 2026-12-31，7 日 = 2026-12-25
 - 模型版本：v2026.06.15
 - 門檻：1d ≥ 0.2、7d ≥ 0.3、新 CVE ≥ 0.1，且分數 ≥ 0.1
 
@@ -25,10 +25,10 @@
 
 | CVE | 日期 | 產品 | 勒索 | 當日 EPSS |
 |---|---|---|---|---|
-| CVE-2026-160777 | 2026-12-31 | Halo Service Solutions HaloPSA |  | 0.014 |
+| CVE-2026-160777 | 2026-12-31 | Halo Service Solutions HaloPSA |  | 0.085 |
 | CVE-2026-107105 | 2026-12-30 | Trellix Trellix HX Console |  | 0.014 |
-| CVE-2026-149566 | 2026-12-30 | Broadcom VMware vCenter |  | 0.022 |
-| CVE-2026-13403 | 2026-12-30 | Trellix Trellix HX Console |  | 0.017 |
+| CVE-2026-149566 | 2026-12-30 | Broadcom VMware vCenter |  | 0.045 |
+| CVE-2026-13403 | 2026-12-30 | Trellix Trellix HX Console |  | 0.032 |
 | CVE-2026-107101 | 2026-12-30 | Trellix Trellix HX Console |  | 0.013 |
 | CVE-2026-94182 | 2026-12-30 | PaperCut PaperCut NG/MF |  | 0.017 |
 | CVE-2026-160616 | 2026-12-30 | PaperCut PaperCut NG/MF |  | 0.010 |
@@ -39,27 +39,26 @@
 | CVE-2020-15175 | 2026-12-29 | GLPI Project / Teclib GLPI |  | 0.698 |
 | CVE-2026-149358 | 2026-12-29 | CAREL boss Supervisors |  | - |
 | CVE-2026-152654 | 2026-12-28 | SonicWall SMA1000 Appliances |  | 0.074 |
-| CVE-2026-139968 | 2026-12-28 | Six Apart Movable Type |  | 0.094 |
+| CVE-2026-139968 | 2026-12-28 | Six Apart Movable Type |  | 0.109 |
 | CVE-2026-155261 | 2026-12-28 | Rocket Software Rocket Terminal Emulator |  | 0.016 |
 
-## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：47 筆
+## 4. KEV 近 30 天新增但 EPSS < 0.1（EPSS 落後，勿依 EPSS 降級）：46 筆
 
 | CVE | KEV 日期 | 產品 | EPSS |
 |---|---|---|---|
-| CVE-2026-160777 | 2026-12-31 | Halo Service Solutions HaloPSA | 0.014 |
+| CVE-2026-160777 | 2026-12-31 | Halo Service Solutions HaloPSA | 0.085 |
 | CVE-2026-94182 | 2026-12-30 | PaperCut PaperCut NG/MF | 0.017 |
 | CVE-2026-160619 | 2026-12-30 | PaperCut MF | 0.039 |
 | CVE-2026-160618 | 2026-12-30 | PaperCut NG/MF | 0.010 |
 | CVE-2026-160616 | 2026-12-30 | PaperCut PaperCut NG/MF | 0.010 |
-| CVE-2026-149566 | 2026-12-30 | Broadcom VMware vCenter | 0.022 |
-| CVE-2026-13403 | 2026-12-30 | Trellix Trellix HX Console | 0.017 |
+| CVE-2026-149566 | 2026-12-30 | Broadcom VMware vCenter | 0.045 |
+| CVE-2026-13403 | 2026-12-30 | Trellix Trellix HX Console | 0.032 |
 | CVE-2026-107105 | 2026-12-30 | Trellix Trellix HX Console | 0.014 |
 | CVE-2026-107101 | 2026-12-30 | Trellix Trellix HX Console | 0.013 |
 | CVE-2026-52728 | 2026-12-29 | pluginsGLPI GenericObject | 0.021 |
 | CVE-2026-161211 | 2026-12-29 | Validator Nu.Validator | 0.063 |
 | CVE-2026-155261 | 2026-12-28 | Rocket Software Rocket Terminal Emulator | 0.016 |
 | CVE-2026-152654 | 2026-12-28 | SonicWall SMA1000 Appliances | 0.074 |
-| CVE-2026-139968 | 2026-12-28 | Six Apart Movable Type | 0.094 |
 | CVE-2026-156442 | 2026-12-23 | Quantum CatDV | 0.022 |
 | CVE-2026-156441 | 2026-12-23 | Quantum CatDV | 0.030 |
 | CVE-2026-144980 | 2026-12-23 | Six Apart Movable Type | 0.013 |
