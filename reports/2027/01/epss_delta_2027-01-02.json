@@ -1,0 +1,504 @@
+{
+  "date": "2027-01-02",
+  "baseline_1d": "2027-01-01",
+  "baseline_7d": "2026-12-26",
+  "model_version": "v2026.06.15",
+  "warnings": [],
+  "kev_ok": true,
+  "kev_count": 1883,
+  "thresholds": {
+    "jump_1d": 0.2,
+    "jump_7d": 0.3,
+    "new_cve_min": 0.1,
+    "floor": 0.1
+  },
+  "epss_jump_not_in_kev": [
+    {
+      "cve": "CVE-2004-1366",
+      "epss": 0.65606,
+      "pct": 0.99304,
+      "epss_1d": 0.65606,
+      "epss_7d": 0.15495,
+      "pct_7d": 0.96991,
+      "d1": 0.0,
+      "d7": 0.5011099999999999,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2025-11700",
+      "epss": 0.66734,
+      "pct": 0.99328,
+      "epss_1d": 0.34393,
+      "epss_7d": 0.33388,
+      "pct_7d": 0.98457,
+      "d1": 0.32341000000000003,
+      "d7": 0.33346000000000003,
+      "reasons": [
+        "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2004-1365",
+      "epss": 0.40565,
+      "pct": 0.9873,
+      "epss_1d": 0.40565,
+      "epss_7d": 0.07362,
+      "pct_7d": 0.94719,
+      "d1": 0.0,
+      "d7": 0.33203,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2004-1367",
+      "epss": 0.40182,
+      "pct": 0.98719,
+      "epss_1d": 0.40182,
+      "epss_7d": 0.07275,
+      "pct_7d": 0.94672,
+      "d1": 0.0,
+      "d7": 0.32907000000000003,
+      "reasons": [
+        "jump_7d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2025-9316",
+      "epss": 0.68708,
+      "pct": 0.99374,
+      "epss_1d": 0.36543,
+      "epss_7d": 0.36543,
+      "pct_7d": 0.98576,
+      "d1": 0.32165000000000005,
+      "d7": 0.32165000000000005,
+      "reasons": [
+        "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
+      "cve": "CVE-2026-149118",
+      "epss": 0.29311,
+      "pct": 0.98283,
+      "epss_1d": 0.29311,
+      "epss_7d": null,
+      "pct_7d": null,
+      "d1": 0.0,
+      "d7": null,
+      "reasons": [
+        "new_cve_high"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    }
+  ],
+  "epss_jump_in_kev": [],
+  "kev_new_7d": [
+    {
+      "cve": "CVE-2026-160777",
+      "dateAdded": "2026-12-31",
+      "product": "Halo Service Solutions HaloPSA",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-107105",
+      "dateAdded": "2026-12-30",
+      "product": "Trellix Trellix HX Console",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-149566",
+      "dateAdded": "2026-12-30",
+      "product": "Broadcom VMware vCenter",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-13403",
+      "dateAdded": "2026-12-30",
+      "product": "Trellix Trellix HX Console",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-107101",
+      "dateAdded": "2026-12-30",
+      "product": "Trellix Trellix HX Console",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-94182",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut PaperCut NG/MF",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-160616",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut PaperCut NG/MF",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-160618",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut NG/MF",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-160619",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut MF",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-161211",
+      "dateAdded": "2026-12-29",
+      "product": "Validator Nu.Validator",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-52728",
+      "dateAdded": "2026-12-29",
+      "product": "pluginsGLPI GenericObject",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2020-15175",
+      "dateAdded": "2026-12-29",
+      "product": "GLPI Project / Teclib GLPI",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-149358",
+      "dateAdded": "2026-12-29",
+      "product": "CAREL boss Supervisors",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-152654",
+      "dateAdded": "2026-12-28",
+      "product": "SonicWall SMA1000 Appliances",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-139968",
+      "dateAdded": "2026-12-28",
+      "product": "Six Apart Movable Type",
+      "ransomware": false
+    },
+    {
+      "cve": "CVE-2026-155261",
+      "dateAdded": "2026-12-28",
+      "product": "Rocket Software Rocket Terminal Emulator",
+      "ransomware": false
+    }
+  ],
+  "kev_low_epss": [
+    {
+      "cve": "CVE-2026-160777",
+      "dateAdded": "2026-12-31",
+      "product": "Halo Service Solutions HaloPSA",
+      "epss": 0.08548
+    },
+    {
+      "cve": "CVE-2026-94182",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut PaperCut NG/MF",
+      "epss": 0.01693
+    },
+    {
+      "cve": "CVE-2026-160619",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut MF",
+      "epss": 0.03891
+    },
+    {
+      "cve": "CVE-2026-160618",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut NG/MF",
+      "epss": 0.01024
+    },
+    {
+      "cve": "CVE-2026-160616",
+      "dateAdded": "2026-12-30",
+      "product": "PaperCut PaperCut NG/MF",
+      "epss": 0.00983
+    },
+    {
+      "cve": "CVE-2026-149566",
+      "dateAdded": "2026-12-30",
+      "product": "Broadcom VMware vCenter",
+      "epss": 0.04528
+    },
+    {
+      "cve": "CVE-2026-13403",
+      "dateAdded": "2026-12-30",
+      "product": "Trellix Trellix HX Console",
+      "epss": 0.03171
+    },
+    {
+      "cve": "CVE-2026-107105",
+      "dateAdded": "2026-12-30",
+      "product": "Trellix Trellix HX Console",
+      "epss": 0.01399
+    },
+    {
+      "cve": "CVE-2026-107101",
+      "dateAdded": "2026-12-30",
+      "product": "Trellix Trellix HX Console",
+      "epss": 0.01346
+    },
+    {
+      "cve": "CVE-2026-52728",
+      "dateAdded": "2026-12-29",
+      "product": "pluginsGLPI GenericObject",
+      "epss": 0.02401
+    },
+    {
+      "cve": "CVE-2026-161211",
+      "dateAdded": "2026-12-29",
+      "product": "Validator Nu.Validator",
+      "epss": 0.06489
+    },
+    {
+      "cve": "CVE-2026-149358",
+      "dateAdded": "2026-12-29",
+      "product": "CAREL boss Supervisors",
+      "epss": 0.02265
+    },
+    {
+      "cve": "CVE-2026-155261",
+      "dateAdded": "2026-12-28",
+      "product": "Rocket Software Rocket Terminal Emulator",
+      "epss": 0.01601
+    },
+    {
+      "cve": "CVE-2026-152654",
+      "dateAdded": "2026-12-28",
+      "product": "SonicWall SMA1000 Appliances",
+      "epss": 0.0739
+    },
+    {
+      "cve": "CVE-2026-156442",
+      "dateAdded": "2026-12-23",
+      "product": "Quantum CatDV",
+      "epss": 0.02174
+    },
+    {
+      "cve": "CVE-2026-156441",
+      "dateAdded": "2026-12-23",
+      "product": "Quantum CatDV",
+      "epss": 0.03033
+    },
+    {
+      "cve": "CVE-2026-144980",
+      "dateAdded": "2026-12-23",
+      "product": "Six Apart Movable Type",
+      "epss": 0.01298
+    },
+    {
+      "cve": "CVE-2026-145459",
+      "dateAdded": "2026-12-22",
+      "product": "Apple iOS and iPadOS",
+      "epss": 0.01835
+    },
+    {
+      "cve": "CVE-2026-138442",
+      "dateAdded": "2026-12-22",
+      "product": "ServiceNow ServiceNow AI Platform",
+      "epss": 0.08344
+    },
+    {
+      "cve": "CVE-2026-155117",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.0057
+    },
+    {
+      "cve": "CVE-2026-155112",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.03128
+    },
+    {
+      "cve": "CVE-2026-155111",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.01739
+    },
+    {
+      "cve": "CVE-2026-152079",
+      "dateAdded": "2026-12-18",
+      "product": "Acronis Acronis Backup",
+      "epss": 0.03171
+    },
+    {
+      "cve": "CVE-2026-152070",
+      "dateAdded": "2026-12-18",
+      "product": "Acronis Acronis Backup",
+      "epss": 0.00916
+    },
+    {
+      "cve": "CVE-2026-146888",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.03843
+    },
+    {
+      "cve": "CVE-2026-146879",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.01376
+    },
+    {
+      "cve": "CVE-2026-146868",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab and MiVoice",
+      "epss": 0.02451
+    },
+    {
+      "cve": "CVE-2026-146859",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.0556
+    },
+    {
+      "cve": "CVE-2026-146857",
+      "dateAdded": "2026-12-18",
+      "product": "Mitel MiCollab",
+      "epss": 0.01634
+    },
+    {
+      "cve": "CVE-2026-151754",
+      "dateAdded": "2026-12-17",
+      "product": "Barracuda Networks Email Security Gateway (ESG)",
+      "epss": 0.07256
+    },
+    {
+      "cve": "CVE-2026-133146",
+      "dateAdded": "2026-12-17",
+      "product": "Ping Identity PingAM",
+      "epss": 0.02874
+    },
+    {
+      "cve": "CVE-2026-58073",
+      "dateAdded": "2026-12-16",
+      "product": "Veeam Service Provider Console",
+      "epss": 0.0163
+    },
+    {
+      "cve": "CVE-2026-58072",
+      "dateAdded": "2026-12-16",
+      "product": "Veeam Service Provider Console",
+      "epss": 0.01444
+    },
+    {
+      "cve": "CVE-2026-41225",
+      "dateAdded": "2026-12-16",
+      "product": "F5 BIG-IP",
+      "epss": 0.00879
+    },
+    {
+      "cve": "CVE-2026-120017",
+      "dateAdded": "2026-12-16",
+      "product": "SAP NetWeaver AS ABAP and ABAP Platform",
+      "epss": 0.01286
+    },
+    {
+      "cve": "CVE-2025-46337",
+      "dateAdded": "2026-12-16",
+      "product": "ADOdb ADOdb",
+      "epss": 0.01602
+    },
+    {
+      "cve": "CVE-2025-4576",
+      "dateAdded": "2026-12-16",
+      "product": "Liferay Portal and DXP",
+      "epss": 0.03507
+    },
+    {
+      "cve": "CVE-2024-38474",
+      "dateAdded": "2026-12-16",
+      "product": "Apache HTTP Server",
+      "epss": 0.05016
+    },
+    {
+      "cve": "CVE-2024-3157",
+      "dateAdded": "2026-12-16",
+      "product": "Google Chromium",
+      "epss": 0.01891
+    },
+    {
+      "cve": "CVE-2024-25608",
+      "dateAdded": "2026-12-16",
+      "product": "Liferay Portal and DXP",
+      "epss": 0.02058
+    },
+    {
+      "cve": "CVE-2022-32793",
+      "dateAdded": "2026-12-16",
+      "product": "Apple Multiple Products",
+      "epss": 0.02247
+    },
+    {
+      "cve": "CVE-2022-26771",
+      "dateAdded": "2026-12-16",
+      "product": "Apple Multiple Products",
+      "epss": 0.028
+    },
+    {
+      "cve": "CVE-2026-0342",
+      "dateAdded": "2026-12-10",
+      "product": "Palo Alto Networks PAN-OS",
+      "epss": 0.05104
+    },
+    {
+      "cve": "CVE-2026-52910",
+      "dateAdded": "2026-12-09",
+      "product": "Linux Kernel",
+      "epss": 0.00668
+    },
+    {
+      "cve": "CVE-2026-23871",
+      "dateAdded": "2026-12-09",
+      "product": "Meta Platforms WhatsApp",
+      "epss": 0.02656
+    },
+    {
+      "cve": "CVE-2026-144435",
+      "dateAdded": "2026-12-09",
+      "product": "F5 AI Guardrails and Red Team",
+      "epss": 0.05105
+    },
+    {
+      "cve": "CVE-2026-87887",
+      "dateAdded": "2026-12-03",
+      "product": "Acronis Acronis Backup",
+      "epss": 0.04853
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
-  "date": "2027-01-01",
-  "baseline_1d": "2026-12-31",
-  "baseline_7d": "2026-12-25",
+  "date": "2027-01-02",
+  "baseline_1d": "2027-01-01",
+  "baseline_7d": "2026-12-26",
   "model_version": "v2026.06.15",
   "warnings": [],
   "kev_ok": true,
@@ -19,7 +19,7 @@
       "pct": 0.99304,
       "epss_1d": 0.65606,
       "epss_7d": 0.15495,
-      "pct_7d": 0.96993,
+      "pct_7d": 0.96991,
       "d1": 0.0,
       "d7": 0.5011099999999999,
       "reasons": [
@@ -31,15 +31,16 @@
       "product": ""
     },
     {
-      "cve": "CVE-2026-107328",
-      "epss": 0.42475,
-      "pct": 0.98783,
-      "epss_1d": 0.42475,
-      "epss_7d": 0.03161,
-      "pct_7d": 0.88747,
-      "d1": 0.0,
-      "d7": 0.39314000000000004,
+      "cve": "CVE-2025-11700",
+      "epss": 0.66734,
+      "pct": 0.99328,
+      "epss_1d": 0.34393,
+      "epss_7d": 0.33388,
+      "pct_7d": 0.98457,
+      "d1": 0.32341000000000003,
+      "d7": 0.33346000000000003,
       "reasons": [
+        "jump_1d",
         "jump_7d"
       ],
       "in_kev": false,
@@ -53,7 +54,7 @@
       "pct": 0.9873,
       "epss_1d": 0.40565,
       "epss_7d": 0.07362,
-      "pct_7d": 0.94724,
+      "pct_7d": 0.94719,
       "d1": 0.0,
       "d7": 0.33203,
       "reasons": [
@@ -70,7 +71,7 @@
       "pct": 0.98719,
       "epss_1d": 0.40182,
       "epss_7d": 0.07275,
-      "pct_7d": 0.94677,
+      "pct_7d": 0.94672,
       "d1": 0.0,
       "d7": 0.32907000000000003,
       "reasons": [
@@ -82,9 +83,27 @@
       "product": ""
     },
     {
+      "cve": "CVE-2025-9316",
+      "epss": 0.68708,
+      "pct": 0.99374,
+      "epss_1d": 0.36543,
+      "epss_7d": 0.36543,
+      "pct_7d": 0.98576,
+      "d1": 0.32165000000000005,
+      "d7": 0.32165000000000005,
+      "reasons": [
+        "jump_1d",
+        "jump_7d"
+      ],
+      "in_kev": false,
+      "kev_added": "",
+      "ransomware": false,
+      "product": ""
+    },
+    {
       "cve": "CVE-2026-149118",
       "epss": 0.29311,
-      "pct": 0.98282,
+      "pct": 0.98283,
       "epss_1d": 0.29311,
       "epss_7d": null,
       "pct_7d": null,
@@ -99,42 +118,7 @@
       "product": ""
     }
   ],
-  "epss_jump_in_kev": [
-    {
-      "cve": "CVE-2026-123890",
-      "epss": 0.74637,
-      "pct": 0.99519,
-      "epss_1d": 0.74637,
-      "epss_7d": 0.13788,
-      "pct_7d": 0.96718,
-      "d1": 0.0,
-      "d7": 0.60849,
-      "reasons": [
-        "jump_7d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-11-20",
-      "ransomware": false,
-      "product": "Broadcom VMware vCenter"
-    },
-    {
-      "cve": "CVE-2024-37152",
-      "epss": 0.80107,
-      "pct": 0.99629,
-      "epss_1d": 0.80107,
-      "epss_7d": 0.20011,
-      "pct_7d": 0.97587,
-      "d1": 0.0,
-      "d7": 0.6009599999999999,
-      "reasons": [
-        "jump_7d"
-      ],
-      "in_kev": true,
-      "kev_added": "2026-12-16",
-      "ransomware": false,
-      "product": "Argo Project Argo CD"
-    }
-  ],
+  "epss_jump_in_kev": [],
   "kev_new_7d": [
     {
       "cve": "CVE-2026-160777",
@@ -292,13 +276,19 @@
       "cve": "CVE-2026-52728",
       "dateAdded": "2026-12-29",
       "product": "pluginsGLPI GenericObject",
-      "epss": 0.02113
+      "epss": 0.02401
     },
     {
       "cve": "CVE-2026-161211",
       "dateAdded": "2026-12-29",
       "product": "Validator Nu.Validator",
-      "epss": 0.06258
+      "epss": 0.06489
+    },
+    {
+      "cve": "CVE-2026-149358",
+      "dateAdded": "2026-12-29",
+      "product": "CAREL boss Supervisors",
+      "epss": 0.02265
     },
     {
       "cve": "CVE-2026-155261",
@@ -340,7 +330,7 @@
       "cve": "CVE-2026-138442",
       "dateAdded": "2026-12-22",
       "product": "ServiceNow ServiceNow AI Platform",
-      "epss": 0.03327
+      "epss": 0.08344
     },
     {
       "cve": "CVE-2026-155117",
